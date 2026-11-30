@@ -301,6 +301,7 @@ inner-column {
 	font-weight: 900;
 	color: var(--ink-primary);
 	text-transform: uppercase;
+	text-wrap: balance;
 }
 
 .loud-voice {

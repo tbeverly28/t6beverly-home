@@ -75,17 +75,20 @@
 				<!-- all the layouts -->
 				<!-- change section to article? -->
 				<ul>
-					<li aria-label="layout-1"><?php include('modules/layout-1.php')?></li>
-					<li aria-label="layout-2"><?php include('modules/layout-2.php')?></li>
-					<li aria-label="layout-3"><?php include('modules/layout-3.php')?></li>
-					<li aria-label="layout-4"><?php include('modules/layout-4.php')?></li>
-					<li aria-label="layout-5"><?php include('modules/layout-5.php')?></li>
-					<li aria-label="layout-6"><?php include('modules/layout-6.php')?></li>
-					<li aria-label="layout-7"><?php include('modules/layout-7.php')?></li>
-					<li aria-label="layout-8"><?php include('modules/layout-8.php')?></li>
-					<li aria-label="layout-9"><?php include('modules/layout-9.php')?></li>
+					<li aria-label="layout-1"><?php include('modules/layout-01.php')?></li>
+					<li aria-label="layout-2"><?php include('modules/layout-02.php')?></li>
+					<li aria-label="layout-3"><?php include('modules/layout-03.php')?></li>
+					<li aria-label="layout-4"><?php include('modules/layout-04.php')?></li>
+					<li aria-label="layout-5"><?php include('modules/layout-05.php')?></li>
+					<li aria-label="layout-6"><?php include('modules/layout-06.php')?></li>
+					<li aria-label="layout-7"><?php include('modules/layout-07.php')?></li>
+					<li aria-label="layout-8"><?php include('modules/layout-08.php')?></li>
+					<li aria-label="layout-9"><?php include('modules/layout-09.php')?></li>
 					<li aria-label="layout-10"><?php include('modules/layout-10.php')?></li>
 					<li aria-label="layout-11"><?php include('modules/layout-11.php')?></li>
+					<li aria-label="layout-12"><?php include('modules/layout-12.php')?></li>
+					<li aria-label="layout-13"><?php include('modules/layout-13.php')?></li>
+					<li aria-label="layout-14"><?php include('modules/layout-14.php')?></li>
 				</ul>
 			</section>
 		</main>
