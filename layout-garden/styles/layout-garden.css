@@ -14,10 +14,10 @@ body {
 	--accent-tertiary: var(--horseradish);
 	--ink-tertiary: dimgray;
 
-	/*layouts list is the new body*/
 	display: flex;
 	flex-direction: column;
 	gap: var(--large-gutter);
+	padding-bottom: var(--large-gutter);
 
 	li > section {
 		background-color: var(--fill-secondary);
@@ -26,24 +26,6 @@ body {
 	inner-column {
 		padding: 0;
 	}
-
-	/* original text styles */
-	.title {
-		font-size: clamp(var(--large-font), 10vw, var(--huge-font));
-	}
-
-	.attention-voice {
-		font-size: var(--large-font);
-	}
-
-	.direction-voice, .calm-voice {
-		font-size: var(--normal-font);
-	}
-
-	.quiet-voice {
-		font-size: clamp(var(--tiny-font), 10vw, var(--small-font));
-	}
-
 
 	/* images */
 	.img-container {
@@ -66,8 +48,9 @@ body {
 	}
 
 	.headings {
-		gap: var(--small-gutter);
-		padding-bottom: 0;
+		display: flex;
+		flex-direction: column;
+		gap: var(--tiny-gutter);
 	}
 
 	.standard-button {
@@ -358,8 +341,8 @@ body {
 	}
 }
 
-@media (prefer-color-theme: dark) {
-	.layout-garden .page-section > ul section:not(.layout-4, .layout-5) {
+@media (prefers-color-scheme: dark) {
+	.layout-garden .page-section > ul {
 		--accent-primary: var(--horseradish);
 		--accent-tertiary: var(--shaleBrown);
 		--ink-tertiary: silver;

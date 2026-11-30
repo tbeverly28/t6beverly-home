@@ -137,12 +137,12 @@
 	}
 	
 	.even-nav * {
-		fill: var(--fill-secondary);
-		color: var(--ink-secondary);
+		fill: var(--off-white);
+		color: var(--off-white);
 	}
 
 	.loud-voice, .direction-voice {
-		color: var(--ink-secondary);
+		color: var(--off-white);
 	}
 
 	.landscape-img {
@@ -351,7 +351,7 @@
 		}
 	}
 
-	@container (min-width: 1200px) {
+	@container (min-width: 1080px) {
 		.card-group1 {
 			grid-column: 2 / 5;
 			border: none;
@@ -883,7 +883,7 @@
 .layout-garden .page-section > ul .layout-12 {
 	/*adopted from pixartprinting layout in v1 garden*/
 	--accent-primary: var(--ok-lightblue);
-	
+
 	inner-column {
 		padding: var(--gutter);
 		gap: 0;
@@ -1002,13 +1002,153 @@
 }
 
 .layout-garden .page-section > ul .layout-13 {
-	
+	/* was the lorain-colors layout but I don't like it anymore sorry :P super simple layout*/
+	container-type: inline-size;
+	min-height: calc(90vh - var(--gutter));
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+
+	inner-column {
+		display: flex;
+		flex-direction: column;
+		gap: var(--large-gutter);
+		padding: var(--gutter);
+
+		@container (min-width: 850px) {
+			padding: 0;
+		}
+	}
+
+	.special {
+		color: var(--ok-lightblue);
+	}
+
+	.body-text {
+		display: flex;
+		flex-direction: column;
+		padding-bottom: var(--gutter);
+
+		p.calm-voice {
+			max-width: 80ch;
+		}
+	}
 }
 
 .layout-garden .page-section > ul .layout-14 {
-	
+	container-type: inline-size;
+	display: grid;
+	grid-template-columns: auto 1fr auto;
+	padding: var(--gutter);
+	gap: var(--gutter);
+	align-items: center;
+
+	.branding {
+		.loud-voice {
+			text-transform: uppercase;
+		}
+
+		.copyright {
+			font-size: 1em;
+		}
+	}
+
+	.slogan, .links, .menu {
+		display: none;
+	}
+
+	.menu-icon,
+	.search-icon {
+		width: 30px;
+		height: 30px;
+		fill: var(--fill-primary);
+		cursor: pointer;
+
+		&:hover {
+			fill: var(--ok-lightblue);
+		}
+	}
+
+	/* medium-size view */
+	@container (min-width: 520px) {
+		.branding {
+			display: flex;
+			flex-direction: row;
+			align-items: center;
+			gap: 12px;
+		}
+		
+		/* slogan visible	 */
+		.slogan {
+			display: block;
+			text-transform: lowercase;
+			.quiet-voice {
+				font-size: 10px;
+				font-weight: 600;
+			}
+		}
+	}
+
+	/* large-size view */
+	@container (min-width: 1550px) {
+		grid-template-columns: auto 3fr 1fr;
+		.menu-button {
+			grid-column: 1;
+			grid-row: 2;
+		}
+
+		.branding {
+			grid-column: span 2;
+		}
+
+		.search-button {
+			grid-column: 4;
+			grid-row: 2;
+		}
+
+		.links {
+			grid-column: 3 / 5;
+			grid-row: 1;
+			display: flex;
+			flex-direction: row;
+			gap: var(--gutter);
+
+			li {
+				width: 100%;
+			}
+
+			a {
+				display: flex;
+				flex-direction: row;
+				color: var(--grayish);
+				border: 1px solid var(--grayish);
+				border-radius: 5px;
+				padding: var(--small-gutter);
+				transition: background-color 0.2s ease, color 0.2s ease;
+
+				&:hover {
+					background-color: var(--ok-lightblue);
+					color: var(--ink-primary);
+				}
+			}
+		}
+
+		.menu {
+			grid-column: span 2;
+			grid-row: 2;
+			display: flex;
+			flex-direction: row;
+			justify-content: space-between;
+
+			a:hover {
+				color: var(--ok-lightblue);
+				text-decoration: var(--fill-primary) 2px underline;
+				text-underline-offset: var(--tiny-gutter);
+			}
+		}
+	}
 }
 
-.layout-garden .page-section > ul section:not(.layout-12, .layout-13, .layout-14) {
+/*.layout-garden .page-section > ul section:not(.layout-14) {
 	display: none;
-}
+}*/
