@@ -8,7 +8,7 @@ body {
 	background-color: var(--fill-secondary);
 }
 
-.layout-garden ul {
+.layout-garden .page-section > ul {
 	--accent-primary: var(--shaleBrown);
 	--accent-secondary: var(--portabelloBrown);
 	--accent-tertiary: var(--horseradish);
@@ -356,4 +356,12 @@ body {
 			gap: var(--small-gutter);
 		}
 	}
+}
+
+@media (prefer-color-theme: dark) {
+	.layout-garden .page-section > ul section:not(.layout-4, .layout-5) {
+		--accent-primary: var(--horseradish);
+		--accent-tertiary: var(--shaleBrown);
+		--ink-tertiary: silver;
+	}	
 }

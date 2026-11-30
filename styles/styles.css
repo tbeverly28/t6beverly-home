@@ -783,11 +783,5 @@ img, svg {
 			}
 		}
 	}
-	
-	.layout-garden ul li > section:not(.layout-4, .layout-5) {
-		--accent-primary: var(--horseradish);
-		--accent-tertiary: var(--shaleBrown);
-		--ink-tertiary: silver;
-	}	
 }
 
