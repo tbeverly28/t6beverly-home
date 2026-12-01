@@ -105,6 +105,11 @@
 				</a>
 			</li>
 			<li>
+				<a href="archive/basics-madlibs" class="special block" target="_blank">
+					PHP Practice | Basics, Madlibs Challenge<time datetime="2026-12-01">12-01-2026</time>
+				</a>
+			</li>
+			<li>
 				<a href="https://codepen.io/Tahir-Beverly/pen/jEBqVKR" class="special block" target="_blank">
 					Research & Destroy | Codepen <time datetime="2026-09-24">09-24-2026</time>
 				</a>
