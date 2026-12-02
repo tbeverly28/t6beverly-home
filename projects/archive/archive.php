@@ -105,7 +105,7 @@
 				</a>
 			</li>
 			<li>
-				<a href="archive/basics-madlibs" class="special block" target="_blank">
+				<a href="archive/pe-php/basics-madlibs" class="special block" target="_blank">
 					PHP Practice | Basics, Madlibs Challenge<time datetime="2026-12-01">12-01-2026</time>
 				</a>
 			</li>

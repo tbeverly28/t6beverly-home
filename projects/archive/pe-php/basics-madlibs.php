@@ -3,7 +3,7 @@
 <head>
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
-	<title>Document</title>
+	<title>Basics + Madlibs</title>
 
 	<style>
 		h1 {
@@ -13,7 +13,8 @@
 		}
 
 		span {
-			color: #59A3E0;
+			background-color: #59A3E0;
+			/*color: #f9f9f9;*/
 		}
 	</style>
 </head>
@@ -38,6 +39,7 @@
 
 			$url = "https://perpetual.education/";
 			$fontSize = 30;
+
 			// + styling!
 			echo "<a href=\"" . $url . "\" style='display: block; font-size:" . $fontSize . "px' target='_blank'>" 
 			. "Perpetual Education Link" . "</a>";
@@ -56,11 +58,11 @@
 			$adjective1 = "explosive";
 			$adjective2 = "divine";
 			
-			echo "<p>Today, every student has a computer small enough to fit into their <mark>" . $noun . "</mark>. You can solve any math problem by simply pushing the computer's little <mark>" . $pluralNoun1 . "</mark>. </p>";
+			echo "<p>Today, every student has a computer small enough to fit into their <mark contenteditable='true'>" . $noun . "</mark>. You can solve any math problem by simply pushing the computer's little <mark contenteditable='true'>" . $pluralNoun1 . "</mark>. </p>";
 		?>
 
 		<p>
-			Computers can add, multiply, divide, and <?="<mark>" . $verb1 . "</mark>"?>. They can also <?="<mark>" . $verb2 . "</mark>"?> better than a human.
+			Computers can add, multiply, divide, and <?="<mark contenteditable='true'>" . $verb1 . "</mark>"?>. They can also <?="<mark contenteditable='true'>" . $verb2 . "</mark>"?> better than a human.
 		</p>
 
 		<p>
