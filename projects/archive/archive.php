@@ -115,6 +115,11 @@
 				</a>
 			</li>
 			<li>
+				<a href="archive/pe-php/arrays-objects-hsl.php" class="special block" target="_blank">
+					PHP Practice | Arrays, Objects, HSL<time datetime="2026-12-02">12-02-2026</time>
+				</a>
+			</li>
+			<li>
 				<a href="https://codepen.io/Tahir-Beverly/pen/jEBqVKR" class="special block" target="_blank">
 					Research & Destroy | Codepen <time datetime="2026-09-24">09-24-2026</time>
 				</a>

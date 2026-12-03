@@ -68,20 +68,6 @@
 		<p>
 			Some computers have their own <?php echo "<span>" . $bodyPlural . "</span>"?>. Others have an <?php echo "<span>" . $adjective1 . "</span>" ?> screen that shows all kinds of <?php echo "<span>" . $pluralNoun2 . "</span>"?> and <?php echo "<span>" . $adjective2 . "</span>" ?> figures.
 		</p>
-
-
-		<!-- testing server communication -->
-		<ul>
-			<!-- "The filename of the currently executing script, relative to the doc root" -->
-			<li>PHP Self?: <?=$_SERVER['PHP_SELF']?></li>
-			<li>HTTP Referrer: <?=$_SERVER['HTTP_REFERER']?></li>
-			<li>HTTP Accepted Language(s): <?=$_SERVER['HTTP_ACCEPT_LANGUAGE']?></li>
-			<li>HTTP Host: <?=$_SERVER['HTTP_HOST']?></li>
-			<li>Check if control flow file exists: <?=file_exists('control-flow.php')?></li>
-			<li>Check if yo.txt exists: <?=file_exists('yo.txt')?></li>
-			<li>Uri Request: <?=$_SERVER['REQUEST_URI']?></li>
-			<li>PHP Version: <?=PHP_VERSION?></li>
-		</ul>
 	</body>
 </html>
 

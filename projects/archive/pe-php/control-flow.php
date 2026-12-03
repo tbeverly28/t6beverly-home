@@ -29,7 +29,6 @@
 	</style>
 </head>
 	<body>
-		<a href="basics-madlibs.php">I AM THE REFERRER! CLICK ME!</a>
 		<h1>Control Flow - Conditional Logic</h1>
 		
 		<?php
