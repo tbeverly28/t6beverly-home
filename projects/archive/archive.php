@@ -125,6 +125,11 @@
 				</a>
 			</li>
 			<li>
+				<a href="archive/pe-php/monsters.php" class="special block" target="_blank">
+					PHP Practice | Functions + more<time datetime="2026-12-03">12-03-2026</time>
+				</a>
+			</li>
+			<li>
 				<a href="https://codepen.io/Tahir-Beverly/pen/jEBqVKR" class="special block" target="_blank">
 					Research & Destroy | Codepen <time datetime="2026-09-24">09-24-2026</time>
 				</a>
