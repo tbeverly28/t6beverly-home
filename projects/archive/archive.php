@@ -125,8 +125,13 @@
 				</a>
 			</li>
 			<li>
-				<a href="archive/pe-php/monsters.php" class="special block" target="_blank">
+				<a href="archive/pe-php/functions.php" class="special block" target="_blank">
 					PHP Practice | Functions + more<time datetime="2026-12-03">12-03-2026</time>
+				</a>
+			</li>
+			<li>
+				<a href="archive/pe-php/forms.php" class="special block" target="_blank">
+					PHP Practice | Learning forms <time datetime="2026-12-05">12-05-2026</time>
 				</a>
 			</li>
 			<li>
