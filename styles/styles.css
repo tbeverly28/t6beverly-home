@@ -5,6 +5,8 @@
 }
 
 :root {
+	--offw-hsl-light: 97.65%;
+	--offb-hsl-light: 7.84%;
 	/* my colors */
 	--off-white: #f9f9f9;
 	--off-black: #141414;
@@ -18,6 +20,7 @@
 	--shaleBrown: #4A4142;
 	--portabelloBrown: #967862;
 	--horseradish: #E4E0C2;
+	
 
 	/* fills */
 	--fill-primary: var(--off-black);
@@ -25,6 +28,7 @@
 	--accent-primary: var(--ok-lightblue);
 	--accent-secondary: var(--ok-lightgreen);
 	--accent-tertiary: var(--ok-green);
+	--primary-hsl: var(--offb-hsl-light);
 
 	/* inks */
 	--ink-primary:  var(--off-black);
@@ -765,6 +769,7 @@ img, svg {
 		--fill-secondary: var(--off-black);
 		--ink-primary: var(--off-white);
 		--ink-secondary: var(--off-black);
+		--primary-hsl: var(--offw-hsl-light);
 
 		.contact .contact-info {
 			background-color: var(--fill-secondary);
