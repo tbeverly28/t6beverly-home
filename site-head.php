@@ -1,11 +1,18 @@
+	
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
 	<meta property="og:image" content="//peprojects.dev/t6beverly/assets/images/meta-share.png">
+
+	<!-- https://perpetual.education/resources/relative-paths-with-php-projects/ -->
+	<!-- <?php include('config.php'); ?>
+	<base href="<?=BASE_URL?>"> -->
 	
 	<!-- styles -->
 	<link rel="stylesheet" href="/t6beverly/styles/styles.css">
+	<!-- now works because of BASE_URL -->
+	<!-- <link rel="stylesheet" href="styles/styles.css"> -->
 	<!-- font apis -->
 	<link rel="preconnect" href="https://fonts.googleapis.com">
 	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
