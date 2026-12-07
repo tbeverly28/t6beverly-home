@@ -4,9 +4,9 @@
 					<div class="thesis">
 						<h3 class="direction-voice">User Interaction:</h4>
 						<ul class="keypoints">
-							<li><button class="special" id="ts-simple">simple</button></li>
-							<li><button class="special" id="ts-exciting">exciting</button></li>
-							<li><button class="special" id="ts-memorable">memorable</button></li>
+							<li><button class="special direction-voice" id="ts-simple">simple</button></li>
+							<li><button class="special direction-voice" id="ts-exciting">exciting</button></li>
+							<li><button class="special direction-voice" id="ts-memorable">memorable</button></li>
 						</ul>
 					</div>
 

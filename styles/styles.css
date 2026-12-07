@@ -147,7 +147,6 @@ inner-column {
 }
 
 .site-nav {
-	/*background-color: var(--fill-secondary);*/
 	padding: var(--small-gutter) var(--gutter);
 	color: var(--ink-primary);
 
@@ -355,7 +354,6 @@ inner-column {
 .special,
 ol li::marker {
 	font-family: "DM Mono", monospace;
-	font-size: clamp(var(--small-font), 4vw, var(--medium-font));
 	font-weight: 500;
 	color: var(--accent-primary);
 }
