@@ -584,8 +584,16 @@ img, svg {
 			list-style-type: decimal-leading-zero;
 		}
 
+		.cat {
+			text-transform: capitalize;
+		}
 
-		li::marker, time {
+		li::marker {
+			color: var(--ink-tertiary);
+			font-size: clamp(var(--small-font), 4vw, var(--medium-font));
+		}
+		
+		time {
 			color: var(--ink-tertiary);
 		}
 	}

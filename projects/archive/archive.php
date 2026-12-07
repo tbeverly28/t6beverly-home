@@ -1,174 +1,338 @@
+<?php
+	$archiveProjects = [
+		[
+			"id" => 1,
+			"name" => "archived person site v1",
+			"category" => "my site",
+			"date" => "2026-10-27",
+			"languages" => ["HTML", "CSS", "PHP"],
+			"desc" => "site prepared for my layout garden v1 with better planned styling than v1",
+			"path" => "mysite-v2"
+		],
+		[
+			"id" => 2,
+			"name" => "NOT Universal Orlando",
+			"category" => "challenge",
+			"date" => "2026-08-19",
+			"languages" => ["HTML", "CSS"],
+			"desc" => "4-page linked website",
+			"path" => "challenges/1"
+		],
+		[
+			"id" => 3,
+			"name" => "dopehats",
+			"category" => "challenge",
+			"date" => "2026-09-28",
+			"languages" => ["HTML", "CSS"],
+			"desc" => "super ultra responsive layout",
+			"path" => "challenges/2"
+		],
+		[
+			"id" => 4,
+			"name" => "Styling Fundamentals",
+			"category" => "codepen",
+			"date" => "2026-09-01",
+			"languages" => ["HTML", "CSS"],
+			"desc" => "module 5",
+			"path" => "https://codepen.io/collection/ZQvegd?grid_type=GRID"
+		],
+		[
+			"id" => 5,
+			"name" => "Sprint",
+			"category" => "codepen",
+			"date" => "2026-09-10",
+			"languages" => ["HTML", "CSS"],
+			"desc" => "module 6",
+			"path" => "https://codepen.io/collection/PoQWpE?grid_type=GRID"
+		],
+		[
+			"id" => 6,
+			"name" => "Advanced Layout and Effects",
+			"category" => "codepen",
+			"date" => "2026-09-17",
+			"languages" => ["HTML", "CSS"],
+			"desc" => "module 7",
+			"path" => "https://codepen.io/collection/OyQWpd?grid_type=GRID"
+		],
+		[
+			"id" => 7,
+			"name" => "Layout Garden",
+			"category" => "codepen",
+			"date" => "2026-10-02",
+			"languages" => ["HTML", "CSS"],
+			"desc" => "module 8",
+			"path" => "https://codepen.io/collection/ojZWJe?grid_type=GRID"
+		],
+		[
+			"id" => 8,
+			"name" => "Blade Runner Test",
+			"category" => "css practice",
+			"date" => "2026-08-30",
+			"languages" => ["HTML", "CSS"],
+			"desc" => "using jump links",
+			"path" => "css-practice1.html"
+		],
+		[
+			"id" => 9,
+			"name" => "iframe",
+			"category" => "css practice",
+			"date" => "2026-08-30",
+			"languages" => ["HTML"],
+			"desc" => "seo hates iframes!",
+			"path" => "css-practice2.html"
+		],
+		[
+			"id" => 10,
+			"name" => "version 0",
+			"category" => "favorites",
+			"date" => "2026-08-11",
+			"languages" => ["HTML"],
+			"desc" => "initial favorite things doc with user-agent styling",
+			"path" => "favorites/favorite-thing-v0.html"
+		],
+		[
+			"id" => 11,
+			"name" => "version 1",
+			"category" => "favorites",
+			"date" => "2026-08-12",
+			"languages" => ["HTML"],
+			"desc" => "version 0 with extra content",
+			"path" => "favorites/favorite-thing-v1.html"
+		],
+		[
+			"id" => 12,
+			"name" => "version 2",
+			"category" => "favorites",
+			"date" => "2026-09-04",
+			"languages" => ["HTML","CSS"],
+			"desc" => "version 1 styled to look like Google Docs",
+			"path" => "favorites/favorite-thing-v2.html"
+		],
+		[
+			"id" => 13,
+			"name" => "version 3",
+			"category" => "favorites",
+			"date" => "2026-09-19",
+			"languages" => ["HTML","CSS"],
+			"desc" => "version 2 with colors and such",
+			"path" => "favorites/favorite-thing-v3.html"
+		],
+		[
+			"id" => 14,
+			"name" => "grids",
+			"category" => "css practice",
+			"date" => "2026-10-11",
+			"languages" => ["HTML","CSS"],
+			"desc" => "learning CSS grid",
+			"path" => "grid-practice"
+		],
+		[
+			"id" => 15,
+			"name" => "First exercise",
+			"category" => "html practice",
+			"date" => "2026-08-11",
+			"languages" => ["HTML"],
+			"desc" => null,
+			"path" => "html-practice1.html"
+		],
+		[
+			"id" => 16,
+			"name" => "DMC GameInformer article",
+			"category" => "html practice",
+			"date" => "2026-08-14",
+			"languages" => ["HTML", "CSS"],
+			"desc" => "attempting to recreate an article layout",
+			"path" => "html-practice2.html"
+		],
+		[
+			"id" => 17,
+			"name" => "version 1",
+			"category" => "html practice",
+			"date" => "2026-08-11",
+			"languages" => ["HTML"],
+			"desc" => "first homepage",
+			"path" => "index-v1.html"
+		],
+		[
+			"id" => 18,
+			"name" => "version 2",
+			"category" => "html practice",
+			"date" => "2026-08-16",
+			"languages" => ["HTML"],
+			"desc" => "second homepage",
+			"path" => "index-v2.html"
+		],
+		[
+			"id" => 19,
+			"name" => "version 1",
+			"category" => "layout garden",
+			"date" => "2026-10-27",
+			"languages" => ["HTML","CSS","PHP"],
+			"desc" => "trying to recreate a bunch of layouts, learning new CSS techniques",
+			"path" => "layout-gardenv1"
+		],
+		[
+			"id" => 20,
+			"name" => "linked site",
+			"category" => "html practice",
+			"date" => "2026-08-12",
+			"languages" => ["HTML"],
+			"desc" => "first try making external links",
+			"path" => "linkedv1/welcome.html"
+		],
+		[
+			"id" => 21,
+			"name" => "Basics, Madlibs Challenge",
+			"category" => "php practice",
+			"date" => "2026-12-01",
+			"languages" => ["HTML","CSS","PHP"],
+			"desc" => null,
+			"path" => "pe-php/basics-madlibs.php"
+		],
+		[
+			"id" => 22,
+			"name" => "Control flow - Conditional Logic",
+			"category" => "php practice",
+			"date" => "2026-12-01",
+			"languages" => ["HTML","CSS","PHP"],
+			"desc" => null,
+			"path" => "pe-php/control-flow.php"
+		],
+		[
+			"id" => 23,
+			"name" => "Arrays, Objects, HSL",
+			"category" => "php practice",
+			"date" => "2026-12-02",
+			"languages" => ["HTML","CSS","PHP"],
+			"desc" => null,
+			"path" => "pe-php/arrays-objects-hsl.php"
+		],
+		[
+			"id" => 24,
+			"name" => "Monster objects",
+			"category" => "php practice",
+			"date" => "2026-12-03",
+			"languages" => ["HTML","CSS","PHP"],
+			"desc" => null,
+			"path" => "pe-php/monsters.php"
+		],
+		[
+			"id" => 25,
+			"name" => "Functions + more",
+			"category" => "php practice",
+			"date" => "2026-12-03",
+			"languages" => ["HTML","CSS","PHP"],
+			"desc" => null,
+			"path" => "pe-php/functions.php"
+		],
+		[
+			"id" => 26,
+			"name" => "Learning forms",
+			"category" => "php practice",
+			"date" => "2026-12-05",
+			"languages" => ["HTML","CSS","PHP"],
+			"desc" => null,
+			"path" => "pe-php/forms.php"
+		],
+		[
+			"id" => 27,
+			"name" => "Even more practice",
+			"category" => "php practice",
+			"date" => "2026-12-06",
+			"languages" => ["HTML","CSS","PHP"],
+			"desc" => "more forms",
+			"path" => "pe-php/practice3x.php"
+		],
+		[
+			"id" => 28,
+			"name" => "Codepen",
+			"category" => "research & destroy",
+			"date" => "2026-09-24",
+			"languages" => ["HTML","CSS"],
+			"desc" => "partially complete replicating pixartprinting blog",
+			"path" => "https://codepen.io/Tahir-Beverly/pen/jEBqVKR"
+		],
+		[
+			"id" => 29,
+			"name" => "99.999999999% Completion",
+			"category" => "research & destroy",
+			"date" => "2026-10-30",
+			"languages" => ["HTML","CSS"],
+			"desc" => "missing some front-end functionality",
+			"path" => "research-destroy"
+		],
+		[
+			"id" => 30,
+			"name" => "Even more practice",
+			"category" => "research & employ",
+			"date" => "2026-11-13",
+			"languages" => ["HTML","CSS"],
+			"desc" => "checking out actual sites to replicate spacing ratios",
+			"path" => "research-employ"
+		],
+		[
+			"id" => 31,
+			"name" => "Busy B's Bookkeeping v1",
+			"category" => "small business sprint",
+			"date" => "2026-09-24",
+			"languages" => ["HTML","CSS"],
+			"desc" => "4 day business sprint",
+			"path" => "busy-b-bookkeeping-v1"
+		],
+		[
+			"id" => 32,
+			"name" => "version 1",
+			"category" => "web portal",
+			"date" => "2026-08-13",
+			"languages" => ["HTML"],
+			"desc" => "list of personal bookmarks",
+			"path" => "portal/web-portal-v1.html"
+		],
+		[
+			"id" => 33,
+			"name" => "version 2",
+			"category" => "web portal",
+			"date" => "2026-09-03",
+			"languages" => ["HTML","CSS"],
+			"desc" => "list of personal bookmarks stylized",
+			"path" => "portal/"
+		]
+	];
+
+	function isWebUrl ($path) {
+		return str_starts_with($path,'http');
+	}
+?>
+
 <section class="page-section archive">
 	<inner-column class="medium">
 		<h2 class="loud-voice">Archive</h1>
-			
+		<!-- https://www.php.net/manual/en/function.strtotime.php -->
 		<!-- https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/time -->
+
 		<ol>
-			<li>
-				<a href="archive/mysite-v2" class="direction-voice special block" target="_blank">
-					Archived Personal Site v2 <time datetime="2026-10-27">10-27-2026</time>
-				</a>
-			</li>
-			<li>
-				<a href="archive/challenges/1" class="direction-voice special block" target="_blank">
-					Challenge 1 | 4-page linked website - NOT Universal Orlando<time datetime="2026-08-19">08-19-2026</time>
-				</a>
-			</li>
-			<li>
-				<a href="archive/challenges/2" class="direction-voice special block" target="_blank">
-					Challenge 2 | Super Ultra Responsive Layout - dopehats <time datetime="2026-09-28">09-28-2026</time>
-				</a>
-			</li>
-			<li>
-				<a href="https://codepen.io/collection/ZQvegd?grid_type=GRID" class="direction-voice special block" target="_blank">
-					Codepens: Module 5 | Styling Fundamentals <time datetime="2026-09-01">09-01-2026</time>
-				</a>
-			</li>
-			<li>
-				<a href="https://codepen.io/collection/PoQWpE?grid_type=GRID" class="direction-voice special block" target="_blank">
-					Codepens: Module 6 | Sprint <time datetime="2026-09-10">09-10-2026</time>
-				</a>
-			</li>
-			<li>
-				<a href="https://codepen.io/collection/OyQWpd?grid_type=GRID" class="direction-voice special block" target="_blank">
-					Codepens: Module 7 | Advanced Layout and Effects <time datetime="2026-09-17">09-17-2026</time>
-				</a>
-			</li>
-			<li>
-				<a href="https://codepen.io/collection/ojZWJe?grid_type=GRID" class="direction-voice special block" target="_blank">
-					Codepens: Module 8 | Layout Garden <time datetime="2026-10-02">10-02-2026</time>
-				</a>
-			</li>
-			<li>
-				<a href="archive/css-practice1.html" class="direction-voice special block" target="_blank">
-					CSS Practice 1 <time datetime="2026-08-30">08-30-2026</time>
-				</a>
-			</li>
-			<li>
-				<a href="archive/css-practice2.html" class="direction-voice special block" target="_blank">
-					CSS Practice 2 <time datetime="2026-08-30">08-30-2026</time>
-				</a>
-			</li>
-			<li>
-				<a href="archive/favorites/favorite-thing-v0.html" class="direction-voice special block" target="_blank">
-					Favorites v0 <time datetime="2026-08-11">08-11-2026</time>
-				</a>
-			</li>
-			<li>
-				<a href="archive/favorites/favorite-thing-v1.html" class="direction-voice special block" target="_blank">
-					Favorites v1 <time datetime="2026-08-12">08-12-2026</time>
-				</a>
-			</li>
-			<li>
-				<a href="archive/favorites/favorite-thing-v2.html" class="direction-voice special block" target="_blank">
-					Favorites v2 <time datetime="2026-09-04">09-04-2026</time>
-				</a>
-			</li>
-			<li>
-				<a href="archive/favorites/favorite-thing-v3.html" class="direction-voice special block" target="_blank">
-					Favorites v3 <time datetime="2026-09-19">09-19-2026</time>
-				</a>
-			</li>
-			<li>
-				<a href="archive/grid-practice" class="direction-voice special block" target="_blank">
-					Grid Practice <time datetime="2026-10-11">10-11-2026</time>
-				</a>
-			</li>
-			<li>
-				<a href="archive/html-practice1.html" class="direction-voice special block" target="_blank">
-					HTML Practice 1 <time datetime="2026-08-11">08-11-2026</time>
-				</a>
-			</li>
-			<li>
-				<a href="archive/html-practice2.html" class="direction-voice special block" target="_blank">
-					HTML Practice 2 <time datetime="2026-08-14">08-14-2026</time>
-				</a>
-			</li>
-			<li>
-				<a href="archive/index-v1.html" class="direction-voice special block" target="_blank">
-					Index v1 <time datetime="2026-08-11">08-11-2026</time>
-				</a>
-			</li>
-			<li>
-				<a href="archive/index-v2.html" class="direction-voice special block" target="_blank">
-					Index v2 <time datetime="2026-08-16">08-16-2026</time>
-				</a>
-			</li>
-			<li>
-				<a href="archive/layout-gardenv1" class="direction-voice special block" target="_blank">
-					Layout Garden v1 <time datetime="2026-10-27">10-27-2026</time>
-				</a>
-			</li>
-			<li>
-				<a href="archive/linkedv1/welcome.html" class="direction-voice special block" target="_blank">
-					Linked Site <time datetime="2026-08-12">08-12-2026</time>
-				</a>
-			</li>
-			<li>
-				<a href="archive/pe-php/basics-madlibs.php" class="direction-voice special block" target="_blank">
-					PHP Practice | Basics, Madlibs Challenge<time datetime="2026-12-01">12-01-2026</time>
-				</a>
-			</li>
-			<li>
-				<a href="archive/pe-php/control-flow.php" class="direction-voice special block" target="_blank">
-					PHP Practice | Control flow - Conditional Logic<time datetime="2026-12-01">12-01-2026</time>
-				</a>
-			</li>
-			<li>
-				<a href="archive/pe-php/arrays-objects-hsl.php" class="direction-voice special block" target="_blank">
-					PHP Practice | Arrays, Objects, HSL<time datetime="2026-12-02">12-02-2026</time>
-				</a>
-			</li>
-			<li>
-				<a href="archive/pe-php/monsters.php" class="direction-voice special block" target="_blank">
-					PHP Practice | Monster objects<time datetime="2026-12-03">12-03-2026</time>
-				</a>
-			</li>
-			<li>
-				<a href="archive/pe-php/functions.php" class="direction-voice special block" target="_blank">
-					PHP Practice | Functions + more<time datetime="2026-12-03">12-03-2026</time>
-				</a>
-			</li>
-			<li>
-				<a href="archive/pe-php/forms.php" class="direction-voice special block" target="_blank">
-					PHP Practice | Learning forms <time datetime="2026-12-05">12-05-2026</time>
-				</a>
-			</li>
-			<li>
-				<a href="archive/pe-php/practice3x.php" class="direction-voice special block" target="_blank">
-					PHP Practice | Even more practice <time datetime="2026-12-06">12-06-2026</time>
-				</a>
-			</li>
-			<li>
-				<a href="https://codepen.io/Tahir-Beverly/pen/jEBqVKR" class="direction-voice special block" target="_blank">
-					Research & Destroy | Codepen <time datetime="2026-09-24">09-24-2026</time>
-				</a>
-			</li>
-			<li>
-				<a href="archive/research-destroy" class="direction-voice special block" target="_blank">
-					Research & Destroy | 99.999999999% Completion <time datetime="2026-10-30">10-30-2026</time>
-				</a>
-			</li>
-			<li>
-				<a href="archive/research-employ" class="direction-voice special block" target="_blank">
-					Research & Employ <time datetime="2026-11-13">11-13-2026</time>
-				</a>
-			</li>
-			<li>
-				<a href="archive/busy-b-bookkeeping-v1" class="direction-voice special block" target="_blank">
-					Small Business Sprint | Busy B's Bookkeeping v1 <time datetime="2026-09-24">09-24-2026</time>
-				</a>
-			</li>
-			<li>
-				<a href="archive/portal/web-portal-v1.html" class="direction-voice special block" target="_blank">
-					Web Portal v1 <time datetime="2026-08-13">08-13-2026</time>
-				</a>
-			</li>
-			<li>
-				<a href="archive/portal" class="direction-voice special block" target="_blank">
-					Web Portal v2 <time datetime="2026-09-03">09-03-2026</time>
-				</a>
-			</li>		
+			<?php
+			
+				foreach ($archiveProjects as $project) { 
+					$id = $project["id"];
+					$name = "<p><span class='cat'>{$project['category']}</span>: {$project['name']}</p>";
+					if ( strtolower($project["category"]) === 'codepen' || isWebUrl($project['path']) ) {
+						$path = $project["path"];
+					} else {
+						$path = "archive/{$project['path']}"; 
+					}
+				?>
+
+				<li>
+					<a href="<?=$path?>" id="ap<?=$id?>" class="direction-voice special block" target="_blank">
+						<?=$name?>
+						<time datetime="<?=$project["date"]?>">
+							<?=date('Y-m-d',strtotime($project["date"]))?> 
+						</time>
+					</a>
+				</li>
+				
+			<?php }?>
 		</ol>
 	</inner-column>
 </section>
