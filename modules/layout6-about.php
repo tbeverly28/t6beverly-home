@@ -5,7 +5,7 @@
 	</div>
 
 	<picture class="img-container landscape-img">
-		<img src="../assets/images/fantastic-mr-fox.jpg" alt="fox with a ski mask">
+		<img src="assets/images/fantastic-mr-fox.jpg" alt="fox with a ski mask">
 	</picture>
 
 	<section class="body-text">
@@ -21,6 +21,6 @@
 	<a href="https://wesandersonfan.substack.com/" class="special link" target="_blank">My Substack</a>
 
 	<picture class="img-container portrait-img">
-		<img src="../assets/images/coolguy.JPG" alt="person smiling">
+		<img src="assets/images/coolguy.JPG" alt="person smiling">
 	</picture>
 </section>

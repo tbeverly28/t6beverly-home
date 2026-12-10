@@ -319,7 +319,7 @@
 					if ( strtolower($project["category"]) === 'codepen' || isWebUrl($project['path']) ) {
 						$path = $project["path"];
 					} else {
-						$path = "archive/{$project['path']}"; 
+						$path = "projects/archive/{$project['path']}"; 
 					}
 				?>
 

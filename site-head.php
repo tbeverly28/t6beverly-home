@@ -1,18 +1,17 @@
-	
-	<meta charset="UTF-8">
-	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<meta charset="UTF-8">
-	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<meta property="og:image" content="//peprojects.dev/t6beverly/assets/images/meta-share.png">
-
 	<!-- https://perpetual.education/resources/relative-paths-with-php-projects/ -->
-	<!-- <?php include('config.php'); ?>
-	<base href="<?=BASE_URL?>"> -->
-	
+	<?php include('config.php'); ?>
+	<base href="<?=BASE_URL?>">
+
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta property="og:image" content="//peprojects.devassets/images/meta-share.png">
+
 	<!-- styles -->
-	<link rel="stylesheet" href="/t6beverly/styles/styles.css">
 	<!-- now works because of BASE_URL -->
-	<!-- <link rel="stylesheet" href="styles/styles.css"> -->
+	<link rel="stylesheet" href="styles/styles.css">
+
 	<!-- font apis -->
 	<link rel="preconnect" href="https://fonts.googleapis.com">
 	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -26,9 +25,9 @@
 		<nav class="site-nav">
 			<ul>
 				<li>
-					<a class="logo block" href="/t6beverly">
+					<a class="logo block" href="">
 						<picture class="img-container">	
-							<img src="/t6beverly/assets/images/meta-share.png" alt="smile">
+							<img src="assets/images/meta-share.png" alt="smile">
 						</picture>
 					</a>
 				</li>
@@ -36,15 +35,15 @@
 				<li>
 					<ul class="menu">
 						<li aria-label="menu item 1">
-							<a class="direction-voice block" href="/t6beverly/about">About</a>
+							<a class="direction-voice block" href="about">About</a>
 						</li>
 
 						<li aria-label="menu item 2">
-							<a class="direction-voice block" href="/t6beverly/layout-garden">Layout Garden</a>
+							<a class="direction-voice block" href="layout-garden">Layout Garden</a>
 						</li>
 
 						<li aria-label="menu item 3">
-							<a class="direction-voice block" href="/t6beverly/projects">Projects</a>
+							<a class="direction-voice block" href="projects">Projects</a>
 						</li>
 
 						<li aria-label="link to footer menu" class="icon">

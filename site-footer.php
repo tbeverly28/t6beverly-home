@@ -18,15 +18,15 @@
 				<nav class="footer-nav" id="footer-nav">
 					<ul class="menu">
 						<li aria-label="menu item 1">
-							<a class="direction-voice block" href="/t6beverly/about">About</a>
+							<a class="direction-voice block" href="about">About</a>
 						</li>
 
 						<li aria-label="menu item 2">
-							<a class="direction-voice block" href="/t6beverly/layout-garden">Layout Garden</a>
+							<a class="direction-voice block" href="layout-garden">Layout Garden</a>
 						</li>
 
 						<li aria-label="menu item 3">
-							<a class="direction-voice block" href="/t6beverly/projects">Projects</a>
+							<a class="direction-voice block" href="projects">Projects</a>
 						</li>
 					</ul>
 				</nav>
@@ -34,22 +34,22 @@
 				<ul class="external-links">
 					<li>
 						<a href="mailto:tahir.beverly03@gmail.com" target="_blank" class="img-container" aria-label="gmail">
-							<img src="/t6beverly/assets/images/email.png" alt="envelope icon">
+							<img src="assets/images/email.png" alt="envelope icon">
 						</a>
 					</li>
 					<li>
 						<a href="https://www.linkedin.com/in/tahir-beverly-73495920b/" target="_blank" class="img-container" aria-label="linked in">
-							<img src="/t6beverly/assets/images/linkedin.png" alt="i n">
+							<img src="assets/images/linkedin.png" alt="i n">
 						</a>
 					</li>
 					<li>
 						<a href="https://github.com/tbeverly28" target="_blank" class="img-container" aria-label="github">
-							<img src="/t6beverly/assets/images/github.png" alt="cat icon">
+							<img src="assets/images/github.png" alt="cat icon">
 						</a>
 					</li>
 					<li>
 						<a href="https://wesandersonfan.substack.com/" target="_blank" class="img-container" aria-label="substack blog">
-							<img src="/t6beverly/assets/images/substack.png" alt="bookmark icon">
+							<img src="assets/images/substack.png" alt="bookmark icon">
 						</a>
 					</li>
 				</ul>
