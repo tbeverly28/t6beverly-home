@@ -296,6 +296,15 @@
 			"languages" => ["HTML","CSS"],
 			"desc" => "list of personal bookmarks stylized",
 			"path" => "portal/"
+		],
+		[
+			"id" => 34,
+			"name" => "practice x1000",
+			"category" => "php practice",
+			"date" => "2026-12-09",
+			"languages" => ["HTML","CSS","PHP"],
+			"desc" => "creating an id card with some cumulative knowledge",
+			"path" => "pe-php/practice-once-more.php"
 		]
 	];
 
