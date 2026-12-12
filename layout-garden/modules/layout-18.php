@@ -1,83 +1,112 @@
 <section aria-label="Layout 18" class="layout-18">
 	<section class="hype-page">
 		<hypegrid>
-			<h2 class="title">hype page</h2>
+			<h2 class="title">Title</h2>
 
-			<h3 class="attention-voice"> Coming from COMICO</h3>
+			<h3 class="direction-voice">short subtitle</h3>
 
 			<ul class="upcoming">
-				<li class="november">
-					<h4 class="calm-voice">In November&mdash;</h4>
-					<ul>
-						<li>
-							<picture class="img-container">
-								<img src="https://peprojects.dev/images/portrait.jpg" alt="">
-							</picture>
-							<div class="description">
-								<h5 class="attention-voice">ROBOTECH The Macross Saga</h5>
-								<p class="calm-voice">#7: In this issue the struggle between the evil Zentraedi and the Robotech forces continues on the surface of Mars. <strong class="name">Jack Herman</strong> scripts, <strong class="name">Mike Leeke</strong> pencils, and <strong class="name">Chris Kalnick</strong> inks.</p>
-							</div>
-						</li>
-						<li>
-							<picture class="img-container">
-								<img src="https://peprojects.dev/images/portrait.jpg" alt="">
-							</picture>
-							<div class="description">
-								<h5 class="attention-voice">ROBOTECH Masters</h5>
-								<p class="calm-voice">#4: While on a routine scout mission with L1. Dana Sterling, Private Bowie Grant is captured by a horde of enemy bioroids. <strong class="name">Mike Baron </strong> scripts, <strong class="name">Nell Vokes</strong> pencils and <strong class="name">Rich Rankin</strong> inks.</p>
-							</div>
-						</li>
-					</ul>
-					<h4 class="attention-voice">MAGEBOOK Volume #2</h4>
+				<!-- column 1 -->
+				<li class="outer-column coming-soon">
+					<!-- GRID: [1,1] -->
+					<article class="inner-column">
+						<picture class="img-container">
+							<img src="https://peprojects.dev/images/portrait.jpg" alt="">
+						</picture>
+
+						<h5 class="attention-voice"><span class="issue-title">issue title</span> alignment, boolean, assets</h5>
+
+						<div class="description">			
+							<p class="calm-voice">#7: Canvas, draft, pro, figma, active state, beta, frontend, validation, sections, scale, node, dev mode, snap to grid, sections, property, smart animate, mockup, figma, snap to grid <strong class="name">Special Name</strong>, <strong class="name">Special Name</strong>, and <strong class="name">Special Name</strong>.</p>
+						</div>
+					</article>
+
+					<!-- GRID: [1,2] -->
+					<article class="inner-column">
+						<picture class="img-container">
+							<img src="https://peprojects.dev/images/portrait.jpg" alt="">
+						</picture>
+
+						<h5 class="attention-voice"><span class="issue-title">issue title</span> Masters</h5>
+
+						<div class="description">
+							<p class="calm-voice">#4: Kanban, sites, padding, designsystem, margin, widgetapi, variant, tap, organization, figma, javascript, branch, auto layout, review, draft, landmark, plugin, figma, animation, librarysync, outline view <strong class="name">Special Name</strong>, <strong class="name">Special Name</strong> and <strong class="name">Special Name</strong>.</p>
+						</div>
+					</article>
+
+					<!-- GRID: [1,3] -->
+					<article class="inner-column">
+						<h5 class="attention-voice"><span class="issue-title">issue title</span></h4>
+					</article>
 				</li>
-				<li class="december">
-					<h4 class="calm-voice">In December&mdash;</h4>
-					<ul>
-						<li>
-							<picture class="img-container">
-								<img src="https://peprojects.dev/images/portrait.jpg" alt="">
-							</picture>
-							<div class="description">
-								<h5 class="attention-voice">ROBOTECH The New Generation</h5>
-								<p class="calm-voice">#4: In this issue, titled "Survival," the group of Robotech freedom fighters headed by Scott Bernard are aided by Yellow Dancer as they attempt to take cover in a hostile forest thick with evil Invid. <strong class="name">Jack Herman</strong> scripts, <strong class="name">Dave Johnson</strong> pencils, and <strong class="name">Tom Poston</strong> inks.</p>
-							</div>
-						</li>
-						<li>
-							<figure class="img-container">
-								<img src="https://peprojects.dev/images/portrait.jpg" alt="">
-								<figcaption class="quiet-voice">MAGE TM and &copy; 1985 Matt Wagner</figcaption>
-							</figure>
-							<div class="description">
-								<h5 class="attention-voice">MAGE</h5>
-								<p class="calm-voice">#10: Join Kevin Matchstick, Edsel, and Sean as they pay a visit to the Styx Casino Hotel and gamble with their lives. Be with us for the 10th installment of the critically acclaimed 15-issue limited series that every comic lover is raving about. Written, penciled, and colored by <strong class="name">Matt Wagner</strong> with <strong class="name">Sam Kieth</strong> on inks. Also in this issue, GRENDEL, the four-page back-up continues. Another <strong class="name">Wagner</strong> creation with <strong class="name">Rich Rankin</strong> providing the inks.</p>
-							</div>
-						</li>
-						<li>
-							<picture class="img-container">
-								<img src="https://peprojects.dev/images/portrait.jpg" alt="">
-							</picture>
-							<div class="description">
-								<h5 class="attention-voice">ROBOTECH The Macross Saga</h5>
-								<p class="calm-voice">#8: Titled "Sweet Sixteen," this issue finds Minmay celebrating her sixteenth birthday while Rick Hunter and the rest of the Robotech fleet combat the never-ending Zentraedi assault. <strong class="name">Jack Herman</strong> scripts, <strong class="name">Reggie Byers</strong> pencils, and <strong class="name">Sam Kieth</strong> inks.</p>
-							</div>
-						</li>
-						<li>
-							<figure class="img-container">
-								<img src="https://peprojects.dev/images/portrait.jpg" alt="">
-								<figcaption class="quiet-voice">ELEMENTALS TM and &copy; 1985 Bill Willingham</figcaption>
-							</figure>
-							<div class="description">
-								<h5 class="attention-voice">ELEMENTALS</h5>
-								<p class="calm-voice">#5: The ELEMENTALS are back and better than ever!! In this issue, titled "Riders On The Storm," Fathom, after having made one of the most unique escapes ever in issue #4, returns in a similarly innovative fashion. This issue concludes the "Natural Order" plotline. Creator <strong class="name">Bill Willingham</strong> plots and pencils, <strong class="name">Jack Herman</strong> scripts, and <strong class="name">Rich Rankin</strong> inks.</p>
-							</div>
-						</li>
-						<li>
-							<div class="description">
-								<h5 class="attention-voice">COMICO CHECKLIST</h5>
-								<p class="calm-voice">#1: Ask your retailer if he has the new <strong>COMICO CHECKLIST</strong>. Now you can be sure you won't miss out on all of the upcoming comics from <strong>COMICO THE COMIC COMPANY</strong>. You'll get exclusive up-to-date information about new projects direct from the publisher. If you love <strong>COMICO</strong> comics, this quarterly checklist is a must-have!</p>
-							</div>
-						</li>
-					</ul>
+				<!-- column 2 -->
+				<li class="outer-column">
+					<!-- GRID: [2,1] -->
+					<article class="inner-column">
+						<picture class="img-container">
+							<img src="https://peprojects.dev/images/portrait.jpg" alt="">
+						</picture>
+
+						<h5 class="attention-voice"><span class="issue-title">issue title</span> measurements, style, config</h5>
+
+						<div class="description">
+							<p class="calm-voice">#4: Mirror, iteration, version, marketplace, dark mode, widgetapi, workflow, journey, figma, html, figma, layers, update, feedback, pluginapi, frames, accessibility tree, spacing, versions, figma, prototype, component sets, design token, embed, draft, inspect panel, config, contrast, review changes, branch, group, section overlays, disabled state, prototyping. <strong class="name">Special Name</strong>, <strong class="name">Special Name</strong>, and <strong class="name">Special Name</strong>.</p>
+						</div>
+					</article>
+
+					<!-- GRID: [2,2] -->
+					<article class="inner-column">
+						<figure class="img-container">
+							<img src="https://peprojects.dev/images/portrait.jpg" alt="">
+							<figcaption class="quiet-voice">ISSUE TITLE TM and &copy; 2026 Tahir Beverly</figcaption>
+						</figure>
+
+						<h5 class="attention-voice"><span class="issue-title">issue title</span></h5>
+
+						<div class="description">		
+							<p class="calm-voice">#10: Widget api, showcase, figma, html, persona, autolayout, cursorchat, pro, flows, alignment, multiplayer, test, inspect panel, auto layout, config, plugins, push, roadmap, ship, figma, pen, onboarding, sites, heuristics, overflow, ungroup, screen reader, nested instances, comments, figma, variables, scale, merge, editor, smart selection, version, access, landmark, componentization, contrast ratio, drop, figma <strong class="name">Special Name</strong> with <strong class="name">Special Name</strong>. Plugin api, librarysync, publish, access, widgetapi, instance swap, branch, link, mockup. <strong class="name">Special Name</strong> and <strong class="name">Special Name</strong></p>
+						</div>
+					</article>
+				</li>
+				<!-- column 3 -->
+				<li class="outer-column no-title">
+					<!-- GRID: [3,1] -->
+					<article class="inner-column">
+						<picture class="img-container">
+							<img src="https://peprojects.dev/images/portrait.jpg" alt="">
+						</picture>
+
+						<h5 class="attention-voice"><span class="issue-title">Issue Title</span> dev, cms, figma</h5>
+
+						<div class="description">
+							<p class="calm-voice">#8: Auto layout, sections, figma, roadmap, editor, designsystem, branches panel, flexbox, interaction, team, figma ai, figma, styles, figma, variables, generate, webhook, accessibility tree, sites, dev, plugin, engineer, team libraries, presentation mode, merge, breakpoint. <strong class="name">Special Name</strong>, <strong class="name">Special Name</strong>, and <strong class="name">Special Name</strong>.</p>
+						</div>
+					</article>
+
+					<!-- GRID: [3,2] -->
+					<article class="inner-column">
+						<figure class="img-container">
+							<img src="https://peprojects.dev/images/portrait.jpg" alt="">
+							<figcaption class="quiet-voice">ISSUE TITLE TM and &copy; 2026 Tahir Beverly</figcaption>
+						</figure>
+
+						<h5 class="attention-voice"><span class="issue-title">Issue title</span></h5>
+
+						<div class="description">
+							<p class="calm-voice">#5: Export, component sets, figma, distribute, figma, figma ai, beta, components, focus ring, editor, branches, ux, team spaces, hover, section, sprint, api, hierarchy, refactor, figma ai, refactor, html, nested instances, focus ring, product, figma ai, pages, widgetapi, slack, figma, alignment, usability, review changes, html, figma, font, viewer, resize, tokens mode, sync, branches, figma, library <strong class="name">Special Name</strong>, <strong class="name">Special Name</strong>, and <strong class="name">Special Name</strong>.</p>
+						</div>
+					</article>	
+				</li>
+				<!-- column 4 -->
+				<li class="outer-column no-title">
+					<!-- GRID: [4,1] -->
+					<article class="inner-column">
+						<h5 class="attention-voice"><span class="issue-title">issue title</span></h5>
+
+						<div class="description">
+							<p class="calm-voice">#1: Boolean, agile, properties, plugin, style, embed, accessibility tree, showcase, version history, style, comments, drop shadow, ship, pen, componentization, publish, branch, canvas, focus ring, properties, component, handoff, screen reader, tokens mode, autolayout, smart selection, figma, teamspace, keyboard nav, figma, distribute, onboarding, figma, affordance, figma, variant, validation, autocomplete, teamspace, onboarding, typescale, outline, figma, swap, alignment, figma, merge, handoff, cursorchat, components, responsive, access!</p>
+						</div>
+					</article>
 				</li>
 			</ul>
 
@@ -100,10 +129,10 @@
 			<p class="calm-voice">Welcome to a new feature in our comics! In future issues you can expect to hear from everyone at Comico about all sorts of things that concern them and what they think might concern <em>you</em>, the reader. This will also be a place for us to answer some of the more complicated questions we get from time to time which we just don't have room for in our letter columns.</p>
 			<p class="calm-voice">As the Advertising and Promotions Director, I would like to kick things off with a brief look back at the last few months&mdash;which, coincidentally, were my <em>first few</em> months here at Comico. My first week on the job was spent in Las Vegas attending the Glenwood Distributors Trade Show and in Los Angeles working with the folks at Harmony Gold on our ROBOTECH books. Both experiences were extremely beneficial and very much like learning advanced calculus Evenlyn Wood style!</p>
 			<p class="calm-voice">The weeks that followed afforded me a little more horizontal downtime (that's sleep, folks!), yet I still had a lot of catching up to do. Meanwhile, Comico was gearing up for the release of NEXT MAN #1 and redesigning the entire look and production of MACROSS over to the ROBOTECH format which ties in with the nationally syndicated television show.</p>
-			<p class="calm-voice">Then finally, just as I was about to catch my breath, we were off to the Chicago Comicon. It was a real treat to actually get to meet those voices over the phone like <strong class="name">Mike Baron, Jeff Dee</strong> and <strong class="name">Jack Herman</strong>&mdash;not to mention all of the loyal readers of Comico's titles! Getting that first-hand input is the greatest experience for us all. The chance to talk to you folks face-to-face and to get your views on what's hot and what's not is invaluable! MAGE fan, NEXT MAN fan, ELEMENTALS fan, ROBOTECH fan, or just all-around Comico fan, if we can't meet you in person please drop us a line, it's the next best thing. So keep those cards and ...! Year, I know you've heard it before but believe me, we really do read each and every one of your letters and we do take your criticism (constructive or otherwise) very seriously.</p>
+			<p class="calm-voice">Then finally, just as I was about to catch my breath, we were off to the Chicago Comicon. It was a real treat to actually get to meet those voices over the phone like <strong class="name">Special Name</strong> and <strong class="name">Special Name</strong>&mdash;not to mention all of the loyal readers of Comico's titles! Getting that first-hand input is the greatest experience for us all. The chance to talk to you folks face-to-face and to get your views on what's hot and what's not is invaluable! MAGE fan, NEXT MAN fan, ELEMENTALS fan, ROBOTECH fan, or just all-around Comico fan, if we can't meet you in person please drop us a line, it's the next best thing. So keep those cards and ...! Year, I know you've heard it before but believe me, we really do read each and every one of your letters and we do take your criticism (constructive or otherwise) very seriously.</p>
 			<p class="calm-voice">Well, looking back at these last few months, all I can say is WOW!!! I've learned enough to know that I've got a lot more to learn about this industry and I look forward to the future here at Comico with much anticpation and wide-eyed amazement. It's been fantastic!</p>
 			<p class="calm-voice">'Til next time, take good care of yourselves and help each other to have the best of times. Happy reading!!!</p>
-			<p class="calm-voice sign-off">Just trying to be, <strong class="name">Bob Schreck</strong></p>
+			<p class="calm-voice sign-off">Sign off, <strong class="name">Special Name</strong></p>
 		</article>
 	</aside>
 
@@ -112,22 +141,22 @@
 			<ul class="staff">
 				<!-- 	dot-leaders in the future?		 -->
 				<li class="calm-voice">
-					<span class="name">Gerry Giovinco</span> <span class="role">Publisher/Art Director</span>
+					<span class="name">Special Name</span> <span class="role">Company Role</span>
 				</li>
 				<li class="calm-voice">
-					<span class="name">Dennis Lasorda P.T.</span> <span class="role">Publisher/Finance Director</span>
+					<span class="name">Special Name</span> <span class="role">Company Role</span>
 				</li>
 				<li class="calm-voice">
-					<span class="name">Phil Lasorda</span> <span class="role">Publisher/Business Director</span>
+					<span class="name">Special Name</span> <span class="role">Company Role</span>
 				</li>
 				<li class="calm-voice">
-					<span class="name">Bob Schreck</span> <span class="role">Advertising and Promotions Director</span>
+					<span class="name">Special Name</span> <span class="role">Company Role</span>
 				</li>
 				<li class="calm-voice">
-					<span class="name">Diana Schulz</span> <span class="role">Editorial Coordinator</span>
+					<span class="name">Special Name</span> <span class="role">Company Role</span>
 				</li>
 				<li class="calm-voice">
-					<span class="name">Mark Hamlin</span> <span class="role">Sales Director (616) 531-7956</span>
+					<span class="name">Special Name</span> <span class="role">Company Role</span>
 				</li>
 			</ul>
 		</div>
