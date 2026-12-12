@@ -554,7 +554,7 @@ img, svg {
 	}
 }
 
-.archive {
+.megalist {
 	h2.loud-voice {
 		padding-top: var(--small-gutter);
 		border-top: 2px solid var(--fill-primary);
@@ -585,7 +585,7 @@ img, svg {
 		}
 
 		.cat {
-			text-transform: capitalize;
+			text-transform: uppercase;
 		}
 
 		li::marker {

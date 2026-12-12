@@ -33,6 +33,8 @@
 				</inner-column>
 			</section>
 			
+			<?php include('exercises/exercises.php')?>
+
 			<?php include('archive/archive.php')?>
 		</main>
 		

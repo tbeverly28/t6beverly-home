@@ -182,69 +182,6 @@
 		],
 		[
 			"id" => 21,
-			"name" => "Basics, Madlibs Challenge",
-			"category" => "php practice",
-			"date" => "2026-12-01",
-			"languages" => ["HTML","CSS","PHP"],
-			"desc" => null,
-			"path" => "pe-php/basics-madlibs.php"
-		],
-		[
-			"id" => 22,
-			"name" => "Control flow - Conditional Logic",
-			"category" => "php practice",
-			"date" => "2026-12-01",
-			"languages" => ["HTML","CSS","PHP"],
-			"desc" => null,
-			"path" => "pe-php/control-flow.php"
-		],
-		[
-			"id" => 23,
-			"name" => "Arrays, Objects, HSL",
-			"category" => "php practice",
-			"date" => "2026-12-02",
-			"languages" => ["HTML","CSS","PHP"],
-			"desc" => null,
-			"path" => "pe-php/arrays-objects-hsl.php"
-		],
-		[
-			"id" => 24,
-			"name" => "Monster objects",
-			"category" => "php practice",
-			"date" => "2026-12-03",
-			"languages" => ["HTML","CSS","PHP"],
-			"desc" => null,
-			"path" => "pe-php/monsters.php"
-		],
-		[
-			"id" => 25,
-			"name" => "Functions + more",
-			"category" => "php practice",
-			"date" => "2026-12-03",
-			"languages" => ["HTML","CSS","PHP"],
-			"desc" => null,
-			"path" => "pe-php/functions.php"
-		],
-		[
-			"id" => 26,
-			"name" => "Learning forms",
-			"category" => "php practice",
-			"date" => "2026-12-05",
-			"languages" => ["HTML","CSS","PHP"],
-			"desc" => null,
-			"path" => "pe-php/forms.php"
-		],
-		[
-			"id" => 27,
-			"name" => "Even more practice",
-			"category" => "php practice",
-			"date" => "2026-12-06",
-			"languages" => ["HTML","CSS","PHP"],
-			"desc" => "more forms",
-			"path" => "pe-php/practice3x.php"
-		],
-		[
-			"id" => 28,
 			"name" => "Codepen",
 			"category" => "research & destroy",
 			"date" => "2026-09-24",
@@ -253,7 +190,7 @@
 			"path" => "https://codepen.io/Tahir-Beverly/pen/jEBqVKR"
 		],
 		[
-			"id" => 29,
+			"id" => 22,
 			"name" => "99.999999999% Completion",
 			"category" => "research & destroy",
 			"date" => "2026-10-30",
@@ -262,7 +199,7 @@
 			"path" => "research-destroy"
 		],
 		[
-			"id" => 30,
+			"id" => 23,
 			"name" => "Even more practice",
 			"category" => "research & employ",
 			"date" => "2026-11-13",
@@ -271,7 +208,7 @@
 			"path" => "research-employ"
 		],
 		[
-			"id" => 31,
+			"id" => 24,
 			"name" => "Busy B's Bookkeeping v1",
 			"category" => "small business sprint",
 			"date" => "2026-09-24",
@@ -280,7 +217,7 @@
 			"path" => "busy-b-bookkeeping-v1"
 		],
 		[
-			"id" => 32,
+			"id" => 25,
 			"name" => "version 1",
 			"category" => "web portal",
 			"date" => "2026-08-13",
@@ -289,31 +226,22 @@
 			"path" => "portal/web-portal-v1.html"
 		],
 		[
-			"id" => 33,
+			"id" => 26,
 			"name" => "version 2",
 			"category" => "web portal",
 			"date" => "2026-09-03",
 			"languages" => ["HTML","CSS"],
 			"desc" => "list of personal bookmarks stylized",
 			"path" => "portal/"
-		],
-		[
-			"id" => 34,
-			"name" => "practice x1000",
-			"category" => "php practice",
-			"date" => "2026-12-09",
-			"languages" => ["HTML","CSS","PHP"],
-			"desc" => "creating an id card with some cumulative knowledge",
-			"path" => "pe-php/practice-once-more.php"
 		]
 	];
 
-	function isWebUrl ($path) {
-		return str_starts_with($path,'http');
-	}
+	// function isWebUrl ($path) {
+	// 	return str_starts_with($path,'http');
+	// }
 ?>
 
-<section class="page-section archive">
+<section class="page-section megalist">
 	<inner-column class="medium">
 		<h2 class="loud-voice">Archive</h1>
 		<!-- https://www.php.net/manual/en/function.strtotime.php -->
