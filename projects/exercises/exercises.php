@@ -98,9 +98,7 @@
 				<li>
 					<a href="<?=$path?>" id="ap<?=$id?>" class="direction-voice special block" target="_blank">
 						<?=$name?>
-						<time datetime="<?=$project["date"]?>">
-							<?=date('Y-m-d',strtotime($project["date"]))?> 
-						</time>
+						<!-- not going to use date for current exercises -->
 					</a>
 				</li>
 				

@@ -171,4 +171,4 @@
 		</main>
 		
 		<!-- site footer -->
-		<?php include('../../site-footer.php')?>	
+		<?php include(ROOT_PATH . '/site-footer.php')?>	

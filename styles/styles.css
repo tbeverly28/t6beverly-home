@@ -352,7 +352,7 @@ inner-column {
 }
 
 .special,
-ol li::marker {
+li::marker {
 	font-family: "DM Mono", monospace;
 	font-weight: 500;
 	color: var(--accent-primary);
@@ -411,7 +411,6 @@ img, svg {
 
 .img-container {
 	display: block;
-	/*max-width: 200px;*/
 }
 
 .icon {
@@ -562,7 +561,7 @@ img, svg {
 		text-transform: lowercase;
 	}
 
-	ol {
+	ol,ul {
 		display: grid;
 		padding: var(--gutter);
 		gap: var(--gutter);
@@ -599,13 +598,14 @@ img, svg {
 	}
 
 	@container (min-width: 500px) {
-		ol a.block {
+		ol a.block, ul a.block {
 			display: grid;
 			grid-template-columns: 1fr auto;
 			gap: var(--large-gutter);
 		}
 
-		ol li::marker, ol time {
+		ol li::marker, ol time,
+		ul li::marker, ul time {
 			color: var(--accent-primary);
 		}
 	}
@@ -766,6 +766,39 @@ img, svg {
 
 	.direction-voice {
 		color: var(--ink-secondary);
+	}
+}
+
+.myForm {
+	display: flex;
+	flex-direction: column;
+	gap: var(--large-gutter);
+	border: 1px solid var(--accent-primary);
+
+	.field {
+		display: flex;
+		flex-direction: column;
+		gap: var(--tiny-gutter);
+
+		+ .field {
+			padding-top: var(--small-gutter);
+		}
+	}
+
+	a.reset {
+		border: none;
+		height: fit-content;
+		align-self: end;
+	}
+
+	button {
+		padding: var(--tiny-gutter);
+		cursor: pointer;
+		border-radius: 8px;
+		background-color: var(--ok-lightblue);
+		border: none;
+		height: fit-content;
+		align-self: end;
 	}
 }
 

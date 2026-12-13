@@ -235,15 +235,11 @@
 			"path" => "portal/"
 		]
 	];
-
-	// function isWebUrl ($path) {
-	// 	return str_starts_with($path,'http');
-	// }
 ?>
 
 <section class="page-section megalist">
 	<inner-column class="medium">
-		<h2 class="loud-voice">Archive</h1>
+		<h2 class="loud-voice">Archive</h2>
 		<!-- https://www.php.net/manual/en/function.strtotime.php -->
 		<!-- https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/time -->
 

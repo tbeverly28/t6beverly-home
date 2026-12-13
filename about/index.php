@@ -15,14 +15,14 @@
 		<main class="page-content about">
 			<section class="page-section">
 				<inner-column class="small">
-					<?php include('../modules/layout6-about.php')?>
+					<?php include(ROOT_PATH . '/modules/layouts/layout6-about.php')?>
 				</inner-column>
 			</section>
 			
-			<?php include('../modules/resume.php')?>
+			<?php include(ROOT_PATH . '/modules/resume.php')?>
 
-			<?php include('../modules/contact.php')?>
+			<?php include(ROOT_PATH . '/modules/contact.php')?>
 		</main>
 		
 		<!-- site footer -->
-		<?php include('../site-footer.php')?>	
+		<?php include(ROOT_PATH . '/site-footer.php')?>	

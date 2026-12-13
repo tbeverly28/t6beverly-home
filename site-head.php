@@ -1,5 +1,5 @@
 	<!-- https://perpetual.education/resources/relative-paths-with-php-projects/ -->
-	<?php include('config.php'); ?>
+	<?php require 'config.php'; ?>
 	<base href="<?=BASE_URL?>">
 
 	<meta charset="UTF-8">
@@ -43,6 +43,10 @@
 						</li>
 
 						<li aria-label="menu item 3">
+							<a class="direction-voice block" href="form-garden">Form Garden</a>
+						</li>
+
+						<li aria-label="menu item 4">
 							<a class="direction-voice block" href="projects">Projects</a>
 						</li>
 
