@@ -58,11 +58,7 @@
 					</li>
 				</ul>
 
-				<!-- <p class='quiet-voice'>Last updated: <?=date("F, d Y", filemtime($_SERVER['SCRIPT_FILENAME']))?> </p> -->
-				<?php 
-					date_default_timezone_set('America/New_York');
-					echo $_SERVER['SCRIPT_FILENAME']; 
-				?>
+				<p class='quiet-voice'>Last updated: <?=date("F, d Y", filemtime($_SERVER['SCRIPT_FILENAME']))?> </p>
 
 				<p class='quiet-voice'>&copy; <?=date("Y")?> Tahir Beverly</p>
 			</inner-column>	

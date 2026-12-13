@@ -1,5 +1,8 @@
 	<!-- https://perpetual.education/resources/relative-paths-with-php-projects/ -->
-	<?php require 'config.php'; ?>
+	<?php 
+		require 'config.php'; 
+		date_default_timezone_set('America/New_York');
+	?>
 	<base href="<?=BASE_URL?>">
 
 	<meta charset="UTF-8">
