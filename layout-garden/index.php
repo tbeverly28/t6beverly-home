@@ -57,7 +57,7 @@
 							</li>
 							
 							<li aria-label="link to footer menu" class="icon">
-								<a href="#footer-nav">
+								<a href="<?=$_SERVER['SCRIPT_NAME'] . "#footer-nav"?>">
 									<svg class="icon" viewBox="0 0 24 24">
 										<path d="M3,18V16H21v2H3Zm0-5V11H21v2H3ZM3,8V6H21V8H3Z"/>
 									</svg>
@@ -98,9 +98,7 @@
 					<li><?php include(ROOT_PATH . '/modules/layouts/layout-13.php')?></li>
 					<li><?php include(ROOT_PATH . '/modules/layouts/layout-14.php')?></li>
 					<li><?php include(ROOT_PATH . '/modules/layouts/layout-15.php')?></li>
-					<!-- <li><?php include(ROOT_PATH . '/modules/layouts/layout-16.php')?></li> -->
-					<!-- <li><?php include(ROOT_PATH . '/modules/layouts/layout-17.php')?></li> -->
-					<li><?php include(ROOT_PATH . '/modules/layouts/layout-18.php')?></li>
+					<!-- layout-16,-17,-18 -->
 				</ul>
 			</section>
 		</main>

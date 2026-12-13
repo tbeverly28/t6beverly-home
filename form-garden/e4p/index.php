@@ -7,7 +7,7 @@
 			include('../../site-head.php');
 			require '../e4pexercises.php';
 
-			$id = $_GET['id'];
+			$id = $_GET['id'] ?? null;
 			$subtitle = "error";
 			$title = "exercise not found";
 
@@ -33,9 +33,10 @@
 				return $result;
 			}
 
-			if (isset($exercises[$id])) {
-				$subtitle = "E4P Chapter: " . $exercises[$id]['chapter'] . " Exercise " . $exercises[$id]['number'];
-				$title = trim($exercises[$id]['name']);
+			if ($id !== null && isset($exercises[$id])) {
+				$exercise = $exercises[$id];
+				$subtitle = "E4P Chapter: " . $exercise['chapter'] . " Exercise " . $exercise['number'];
+				$title = trim($exercise['name']);
 		?>
 
 		<section class="page-header">
@@ -50,7 +51,7 @@
 		<main class="page-content">
 			<section class="page-section">
 				<inner-column class="small">
-					<?php include ROOT_PATH . "/modules/forms/exercise{$exercises[$id]['chapter']}-{$exercises[$id]['number']}.php"; ?>
+					<?php include ROOT_PATH . "/modules/forms/exercise{$exercise['chapter']}-{$exercise['number']}.php"; ?>
 				</inner-column>
 			</section>
 		</main>

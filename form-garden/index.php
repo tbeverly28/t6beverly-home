@@ -29,7 +29,7 @@
 							?>
 
 							<li>
-								<a href="form-garden/e4p?id=<?=$id?>" class="direction-voice special block" target="_blank">
+								<a href="form-garden/e4p?id=<?=$id?>" class="direction-voice special block">
 									<?=$name?>
 								</a>
 							</li>

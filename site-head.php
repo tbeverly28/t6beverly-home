@@ -50,8 +50,8 @@
 							<a class="direction-voice block" href="projects">Projects</a>
 						</li>
 
-						<li aria-label="link to footer menu" class="icon">
-							<a href="#footer-nav">
+						<li aria-label="link to footer menu" class="icon">	
+							<a href="<?=$_SERVER['SCRIPT_NAME'] . "#footer-nav"?>">
 								<svg class="icon" viewBox="0 0 24 24">
 									<path d="M3,18V16H21v2H3Zm0-5V11H21v2H3ZM3,8V6H21V8H3Z"/>
 								</svg>

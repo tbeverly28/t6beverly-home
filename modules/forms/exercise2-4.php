@@ -6,7 +6,6 @@
 	$template = 1;
 
 	if ( isset($_POST["submitted"]) ) {
-		$e3Author = $_POST["e3Author"];
 		$noun = $_POST["noun"];
 		$verb = $_POST["verb"];
 		$adj = $_POST["adj"];
