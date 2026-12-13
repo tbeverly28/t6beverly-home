@@ -10,11 +10,11 @@
 		</div>
 
 		<ul class="card-grid">
-			<li><?php include('components/sample-card.php')?></li>
-			<li><?php include('components/sample-card.php')?></li>
-			<li><?php include('components/sample-card.php')?></li>
-			<li><?php include('components/sample-card.php')?></li>
-			<li><?php include('components/sample-card.php')?></li>
+			<li><?php include(ROOT_PATH . '/modules/components/sample-card.php')?></li>
+			<li><?php include(ROOT_PATH . '/modules/components/sample-card.php')?></li>
+			<li><?php include(ROOT_PATH . '/modules/components/sample-card.php')?></li>
+			<li><?php include(ROOT_PATH . '/modules/components/sample-card.php')?></li>
+			<li><?php include(ROOT_PATH . '/modules/components/sample-card.php')?></li>
 		</ul>
 	</inner-column>
 </section>

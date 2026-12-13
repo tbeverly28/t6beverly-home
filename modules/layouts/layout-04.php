@@ -1,5 +1,5 @@
 <section aria-label="Layout Four" class="layout-4">
-	<?php include('components/even-nav.php')?>
+	<?php include(ROOT_PATH . '/modules/components/even-nav.php')?>
 
 	<picture class="img-container landscape-img">
 	</picture>

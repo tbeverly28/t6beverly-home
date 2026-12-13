@@ -26,6 +26,10 @@
 						</li>
 
 						<li aria-label="menu item 3">
+							<a class="direction-voice block" href="form-garden">Form Garden</a>
+						</li>
+
+						<li aria-label="menu item 4">
 							<a class="direction-voice block" href="projects">Projects</a>
 						</li>
 					</ul>

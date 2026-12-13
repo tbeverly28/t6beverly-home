@@ -1,7 +1,8 @@
 <!doctype html>
 <html lang="en">
 	<head>
-		<?php include('../config.php'); ?>
+		<?php require '../config.php'; ?>
+
 		<base href="<?=BASE_URL?>">
 
 		<title>Layout Garden</title>
@@ -48,11 +49,15 @@
 							</li>
 
 							<li aria-label="menu item 3">
-								<a class="direction-voice block" href="projects">Projects</a>
+								<a class="direction-voice block" href="form-garden">Form Garden</a>
 							</li>
 
+							<li aria-label="menu item 4">
+								<a class="direction-voice block" href="projects">Projects</a>
+							</li>
+							
 							<li aria-label="link to footer menu" class="icon">
-								<a href="#footer-nav">
+								<a href="<?=$_SERVER['SCRIPT_NAME'] . "#footer-nav"?>">
 									<svg class="icon" viewBox="0 0 24 24">
 										<path d="M3,18V16H21v2H3Zm0-5V11H21v2H3ZM3,8V6H21V8H3Z"/>
 									</svg>
@@ -78,27 +83,25 @@
 				<!-- all the layouts -->
 				<!-- change section to article? -->
 				<ul>
-					<li><?php include('modules/layout-01.php')?></li>
-					<li><?php include('modules/layout-02.php')?></li>
-					<li><?php include('modules/layout-03.php')?></li>
-					<li><?php include('modules/layout-04.php')?></li>
-					<li><?php include('modules/layout-05.php')?></li>
-					<li><?php include('modules/layout-06.php')?></li>
-					<li><?php include('modules/layout-07.php')?></li>
-					<li><?php include('modules/layout-08.php')?></li>
-					<li><?php include('modules/layout-09.php')?></li>
-					<li><?php include('modules/layout-10.php')?></li>
-					<li><?php include('modules/layout-11.php')?></li>
-					<li><?php include('modules/layout-12.php')?></li>
-					<li><?php include('modules/layout-13.php')?></li>
-					<li><?php include('modules/layout-14.php')?></li>
-					<li><?php include('modules/layout-15.php')?></li>
-					<!-- <li><?php include('modules/layout-16.php')?></li> -->
-					<!-- <li><?php include('modules/layout-17.php')?></li> -->
-					<li><?php include('modules/layout-18.php')?></li>
+					<li><?php include(ROOT_PATH . '/modules/layouts/layout-01.php')?></li>
+					<li><?php include(ROOT_PATH . '/modules/layouts/layout-02.php')?></li>
+					<li><?php include(ROOT_PATH . '/modules/layouts/layout-03.php')?></li>
+					<li><?php include(ROOT_PATH . '/modules/layouts/layout-04.php')?></li>
+					<li><?php include(ROOT_PATH . '/modules/layouts/layout-05.php')?></li>
+					<li><?php include(ROOT_PATH . '/modules/layouts/layout-06.php')?></li>
+					<li><?php include(ROOT_PATH . '/modules/layouts/layout-07.php')?></li>
+					<li><?php include(ROOT_PATH . '/modules/layouts/layout-08.php')?></li>
+					<li><?php include(ROOT_PATH . '/modules/layouts/layout-09.php')?></li>
+					<li><?php include(ROOT_PATH . '/modules/layouts/layout-10.php')?></li>
+					<li><?php include(ROOT_PATH . '/modules/layouts/layout-11.php')?></li>
+					<li><?php include(ROOT_PATH . '/modules/layouts/layout-12.php')?></li>
+					<li><?php include(ROOT_PATH . '/modules/layouts/layout-13.php')?></li>
+					<li><?php include(ROOT_PATH . '/modules/layouts/layout-14.php')?></li>
+					<li><?php include(ROOT_PATH . '/modules/layouts/layout-15.php')?></li>
+					<!-- layout-16,-17,-18 -->
 				</ul>
 			</section>
 		</main>
 		
 		<!-- site footer -->
-		<?php include('../site-footer.php')?>	
+		<?php include(ROOT_PATH . '/site-footer.php')?>	
