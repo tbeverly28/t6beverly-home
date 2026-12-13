@@ -30,5 +30,15 @@
 			"chapter" => 2,
 			"number" => 6
 		],	
+		[
+			"name" => "anagram checker",
+			"chapter" => 5,
+			"number" => 24
+		],
+		[
+			"name" => "validating inputs",
+			"chapter" => 5,
+			"number" => 27
+		],
 	];
 ?>

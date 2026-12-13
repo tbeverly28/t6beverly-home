@@ -53,7 +53,7 @@
 			switch ($template) {
 				case 1:
 	?>
-	<p class='calm-voice special'>Every morning, a/an <?=$noun?> <?=$adverb?> <?=$verb?> right into my <?=$adj?> kitchen counter.</p>
+	<p class='calm-voice special'>Every morning, a/an <?=$noun?> <?=$adverb?> <?=$verb?> right onto my <?=$adj?> kitchen counter.</p>
 
 	<?php break; case 2: ?>
 	<p class='calm-voice special'>Before I could take a bit, a/an <?=$adj?> <?=$noun?> <?=$adverb?> <?=$verb?> onto my plate.</p>

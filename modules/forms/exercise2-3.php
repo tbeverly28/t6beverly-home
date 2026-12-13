@@ -12,7 +12,7 @@
 <form method="POST" class="myForm">
 	<div class="field">
 		<label class="direction-voice">Quote</label>
-		<input type="text" class="calm-voice" name="quote" value='<?=$quote?>' placeholder='You know nothing, Jon Snow'>
+		<input type="text" class="calm-voice" name="quote" value='<?=$quote?>' placeholder='You know nothing, Jon Snow' required>
 	</div>
 
 	<div class="field">

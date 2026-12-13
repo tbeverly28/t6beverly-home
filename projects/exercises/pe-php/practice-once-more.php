@@ -483,9 +483,7 @@
 		</ul>
 	</student-card>
 
-	<?php 
-			var_dump($student);
-		}
+	<?php var_dump($student); }
 	?>
 </section>
 

@@ -33,6 +33,37 @@
 				return $result;
 			}
 
+			function isAnagram($word1, $word2) {
+				$word1 = strtolower($word1);
+				$word2 = strtolower($word2);
+				// count_chars automatically sorts map
+				$charcount1 = count_chars($word1, 1);
+				$charcount2 = count_chars($word2, 1);
+
+				foreach ($charcount1 as $char => $count) {
+					if ( !array_key_exists($char, $charcount2) || $count !== $charcount2[$char]) {
+						return false;
+					}
+				}
+				return true;
+			}
+
+			function isValidName($name) {
+				return preg_match('/^[A-z]{2,}$/',$name);
+			}
+
+			function isValidEmployeeID($id) {
+				return preg_match('/^[A-Z]{2}-\d{4}$/',$id);
+			}
+
+			function isValidZip($zip) {
+				return preg_match('/^\d{5}$/',$zip);
+			}
+
+			function isValidDOB($dob) {
+				return preg_match('/^\d{4}-(0[1-9]|1[0-2])-(0[1-9]|[12][0-9]|3[01])$/',$dob);
+			}
+
 			if ($id !== null && isset($exercises[$id])) {
 				$exercise = $exercises[$id];
 				$subtitle = "E4P Chapter: " . $exercise['chapter'] . " Exercise " . $exercise['number'];
@@ -40,17 +71,17 @@
 		?>
 
 		<section class="page-header">
-			<inner-column class="small">
+			<inner-column class="small for-forms">
 				<div class="headers">
-					<h2 class="special"><?=$subtitle?></h2>
-					<h1 class="title"><?=$title?></h1>
+					<h2 class="special calm-voice"><?=$subtitle?></h2>
+					<h1 class="loud-voice"><?=$title?></h1>
 				</div>	
 			</inner-column>
 		</section>
 		
 		<main class="page-content">
 			<section class="page-section">
-				<inner-column class="small">
+				<inner-column class="small for-forms">
 					<?php include ROOT_PATH . "/modules/forms/exercise{$exercise['chapter']}-{$exercise['number']}.php"; ?>
 				</inner-column>
 			</section>

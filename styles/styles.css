@@ -101,8 +101,20 @@ body {
 	inner-column {
 		gap: var(--tiny-gutter);
 
-		h1.title, .headers {
+		h1.title {
 			align-self: center;
+		}
+
+		.headers {
+			align-self: center;
+
+			&:has(.loud-voice) {
+				align-self: start;
+
+				.loud-voice {
+					text-transform: capitalize;
+				}
+			}
 		}
 	}
 
@@ -130,8 +142,17 @@ inner-column {
 		max-width: 1900px;
 	}
 
+	/*form page inner-columns need to be a little tighter*/
+	&.for-forms {
+		padding: var(--gutter) var(--tiny-gutter);
+	}
+
 	@container (min-width: 600px) {
 		padding: var(--huge-gutter) var(--large-gutter);
+
+		&.for-forms {
+			padding: var(--large-gutter);
+		}
 	}
 }
 
@@ -770,15 +791,15 @@ img, svg {
 
 inner-column:has(.myForm) {
 	display: flex;
-	flex-direction: column-reverse;
-	gap: var(--small-gutter);
+	flex-direction: column;
+	gap: var(--large-gutter);
 	align-items: center;
 
 	.output {
 		display: flex;
 		flex-direction: column;
 		gap: var(--gutter);
-		/*max-width: 600px;*/
+		overflow-wrap: anywhere;
 		width: 100%;
 		padding: var(--gutter) var(--gutter) var(--huge-gutter) var(--gutter);
 		border: 1px solid var(--fill-primary);
@@ -786,10 +807,9 @@ inner-column:has(.myForm) {
 
 	.myForm {
 		width: 100%;
-		/*max-width: 600px;*/
 		display: grid;
 		grid-template-columns: 1fr 1fr;
-		gap: var(--large-gutter);
+		gap: var(--large-gutter) var(--small-gutter);
 		border: 1px solid var(--fill-secondary);
 		padding: var(--gutter) var(--small-gutter) var(--large-gutter) var(--small-gutter);
 		border: 1px solid var(--fill-primary);
@@ -810,13 +830,18 @@ inner-column:has(.myForm) {
 			&::placeholder {
 				color: var(--grayish);
 			}
+
+			&:focus {
+				outline: 3px solid var(--accent-primary);
+			}
 		}
 
 		a.reset {
 			border: 1px solid var(--grayish);
-			text-align: center;
-			padding: var(--tiny-gutter);
+			padding: var(--small-gutter);
 			color: var(--grayish);
+			align-content: center;
+			text-align: center;
 
 			&:hover {
 				border-color: var(--fill-primary);
@@ -825,12 +850,18 @@ inner-column:has(.myForm) {
 		}
 
 		button {
-			padding: var(--tiny-gutter);
+			padding: var(--small-gutter);
 			cursor: pointer;
 			background-color: var(--ok-lightblue);
 			border: none;
+			transition: background-color 0.4s ease-in-out;
+
+			&:hover {
+				/*ok-lightblue that's slightly lighter*/
+				background-color: hsl(207.11 68.53% 35%);
+			}
 		}
-	}
+	}	
 }
 
 @media (prefers-color-scheme: dark) {

@@ -1,5 +1,5 @@
 <?php 
-	$num1 = 0;
+	$num1 = 23;
 	$num2 = 0;
 
 	if ( isset($_POST["submitted"]) ) {

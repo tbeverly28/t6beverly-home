@@ -1,5 +1,5 @@
 <?php 
-	$name = "";
+	$name = "Tahir";
 
 	if ( isset($_POST["submitted"]) ) {
 		$name = $_POST["name"]; 

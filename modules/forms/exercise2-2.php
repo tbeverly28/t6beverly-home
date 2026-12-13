@@ -1,5 +1,5 @@
 <?php 
-	$input = "";
+	$input = "test";
 
 	if ( isset($_POST["submitted"]) ) {
 		$input = $_POST["input"]; 
@@ -25,7 +25,7 @@
 			$count = strlen($input);
 	?>
 
-	<p class='calm-voice special'><?=$input?> has <?=$count?> characters.</p>
+	<p class='calm-voice special'>"<?=$input?>" has <?=$count?> characters.</p>
 
 	<?php } ?>
 </div>

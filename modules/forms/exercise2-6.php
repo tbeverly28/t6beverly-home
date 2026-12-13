@@ -1,6 +1,6 @@
 <?php 
-	$age = 0;
-	$retire = 0;
+	$age = 23;
+	$retire = 23;
 
 	if ( isset($_POST["submitted"]) ) {
 		$age = $_POST["age"];
@@ -41,7 +41,7 @@
 			$retireYear = $currentYear + $diff; 
 	?>
 
-	<p class='calm-voice special'>It's <?=$currentYear?>, so you can retire in <?=$retireYear?>.</p>
+	<p class='calm-voice special'>The year is <?=$currentYear?>. A zombie apocalypse will arrive in <?=$retireYear?>, the year you retire.</p>
 
 	<?php } } ?>
 </div>
