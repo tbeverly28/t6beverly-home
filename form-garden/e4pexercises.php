@@ -40,5 +40,20 @@
 			"chapter" => 5,
 			"number" => 27
 		],
+		[
+			"name" => "multiplication table",
+			"chapter" => 6,
+			"number" => 30
+		],	
+		[
+			"name" => "magic 8 ball",
+			"chapter" => 7,
+			"number" => 33
+		],
+		[
+			"name" => "filter strings",
+			"chapter" => 7,
+			"number" => 38
+		]
 	];
 ?>

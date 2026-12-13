@@ -802,6 +802,30 @@ inner-column:has(.myForm) {
 		width: 100%;
 		padding: var(--gutter) var(--gutter) var(--huge-gutter) var(--gutter);
 		border: 1px solid var(--fill-primary);
+
+		&:has(.simple-grid) {
+			padding-inline: var(--tiny-gutter);
+		}
+
+		table.simple-grid {
+			border-top: 1px solid var(--grayish);
+			border-right: 1px solid var(--grayish);
+
+			tbody {
+				display: grid;
+			}
+
+			tr {
+				display: grid;
+				grid-template-columns: subgrid;
+			}
+
+			td {
+				border-left: 1px solid var(--grayish);
+				border-bottom: 1px solid var(--grayish);
+				text-align: center;
+			}
+		}
 	}
 
 	.myForm {
@@ -820,7 +844,7 @@ inner-column:has(.myForm) {
 			grid-column: span 2;
 		}
 
-		input {
+		input, select {
 			padding: var(--tiny-gutter);
 			background-color: var(--off-white);
 			color: var(--off-black);
@@ -833,6 +857,10 @@ inner-column:has(.myForm) {
 			&:focus {
 				outline: 3px solid var(--accent-primary);
 			}
+		}
+
+		select.calm-voice {
+			color: var(--grayish);
 		}
 
 		a.reset {
