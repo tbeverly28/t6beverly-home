@@ -215,8 +215,7 @@ inner-column {
 
 			.thesis {
 				display: grid;
-				gap: var(--gutter);
-				
+				gap: var(--gutter);	
 			}
 
 			.keypoints {
