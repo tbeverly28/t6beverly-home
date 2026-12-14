@@ -144,7 +144,120 @@ inner-column {
 
 	/*form page inner-columns need to be a little tighter*/
 	&.for-forms {
+		align-items: center;
 		padding: var(--gutter) var(--tiny-gutter);
+
+		.output {
+			display: flex;
+			flex-direction: column;
+			gap: var(--gutter);
+			overflow-wrap: anywhere;
+			width: 100%;
+			padding: var(--gutter) var(--gutter) var(--huge-gutter) var(--gutter);
+			border: 1px solid var(--fill-primary);
+
+			&:has(.simple-grid) {
+				padding-inline: var(--tiny-gutter);
+
+				.simple-grid {
+					border-top: 1px solid var(--grayish);
+					border-right: 1px solid var(--grayish);
+
+					tbody {
+						display: grid;
+					}
+
+					tr {
+						display: grid;
+						grid-template-columns: subgrid;
+					}
+
+					td {
+						border-left: 1px solid var(--grayish);
+						border-bottom: 1px solid var(--grayish);
+						text-align: center;
+					}
+				}
+			}
+
+			&:has(.theface) {
+				border: none;
+				padding: var(--gutter);
+				align-items: center;
+
+				.img-container {
+					aspect-ratio: 1;
+					max-width: 500px;
+				}
+
+				.theface {
+					align-content: center;
+					background-image: url("../assets/images/curious.svg");
+				}
+			}
+		}
+
+		.myForm {
+			width: 100%;
+			display: grid;
+			grid-template-columns: 1fr 1fr;
+			gap: var(--large-gutter) var(--small-gutter);
+			border: 1px solid var(--fill-secondary);
+			padding: var(--gutter) var(--small-gutter) var(--large-gutter) var(--small-gutter);
+			border: 1px solid var(--fill-primary);
+
+			.field {
+				display: flex;
+				flex-direction: column;
+				gap: var(--tiny-gutter);
+				grid-column: span 2;
+			}
+
+			input, select {
+				padding: var(--tiny-gutter);
+				background-color: var(--off-white);
+				color: var(--off-black);
+				border: 1px solid var(--grayish);
+				
+				&::placeholder {
+					color: var(--grayish);
+				}
+
+				&:focus {
+					outline: 3px solid var(--accent-primary);
+				}
+			}
+
+			select.calm-voice {
+				color: var(--grayish);
+			}
+
+			a.reset {
+				border: 1px solid var(--grayish);
+				padding: var(--small-gutter);
+				color: var(--grayish);
+				align-content: center;
+				text-align: center;
+
+				&:hover {
+					border-color: var(--fill-primary);
+					color: var(--ink-primary);
+				}
+			}
+
+			button {
+				padding: var(--small-gutter);
+				cursor: pointer;
+				background-color: var(--ok-lightblue);
+				border: none;
+				transition: background-color 0.4s ease-in-out;
+
+				&:hover {
+					/*ok-lightblue that's slightly lighter*/
+					background-color: hsl(207.11 68.53% 35%);
+				}
+			}
+		}	
 	}
 
 	@container (min-width: 600px) {
@@ -155,6 +268,8 @@ inner-column {
 		}
 	}
 }
+
+
 
 
 /* header, footer */
@@ -208,8 +323,6 @@ inner-column {
 	}
 }
 
-
-
 .site-footer {
 	background-color: var(--fill-secondary);
 	padding-top: var(--huge-gutter);
@@ -242,22 +355,6 @@ inner-column {
 				display: flex;
 				flex-direction: column;
 				gap: var(--gutter);
-			}
-
-			.img-container {
-				width: 100%;
-				max-width: none;
-				background-color: var(--accent-primary);
-				padding: 50px;
-			}
-
-			.theface {
-				background-image: url("../assets/images/serene.svg");
-				background-repeat: no-repeat;
-				background-size: contain;
-				background-position: center;
-				height: 100%;
-				transition: background-image 0.2s ease-in-out;
 			}
 		}
 
@@ -430,6 +527,27 @@ img, svg {
 
 .img-container {
 	display: block;
+
+	&:has(.theface) {
+		width: 100%;
+		max-width: none;
+		background-color: var(--accent-primary);
+		padding: 50px;
+
+		.theface {
+			background-image: url("../assets/images/serene.svg");
+			background-repeat: no-repeat;
+			background-size: contain;
+			background-position: center;
+			height: 100%;
+			transition: background-image 0.2s ease-in-out;
+
+			.title.special {
+				text-align: center;
+				color: var(--off-black);
+			}
+		}
+	}
 }
 
 .icon {
@@ -786,109 +904,6 @@ img, svg {
 	.direction-voice {
 		color: var(--ink-secondary);
 	}
-}
-
-inner-column:has(.myForm) {
-	display: flex;
-	flex-direction: column;
-	gap: var(--large-gutter);
-	align-items: center;
-
-	.output {
-		display: flex;
-		flex-direction: column;
-		gap: var(--gutter);
-		overflow-wrap: anywhere;
-		width: 100%;
-		padding: var(--gutter) var(--gutter) var(--huge-gutter) var(--gutter);
-		border: 1px solid var(--fill-primary);
-
-		&:has(.simple-grid) {
-			padding-inline: var(--tiny-gutter);
-		}
-
-		table.simple-grid {
-			border-top: 1px solid var(--grayish);
-			border-right: 1px solid var(--grayish);
-
-			tbody {
-				display: grid;
-			}
-
-			tr {
-				display: grid;
-				grid-template-columns: subgrid;
-			}
-
-			td {
-				border-left: 1px solid var(--grayish);
-				border-bottom: 1px solid var(--grayish);
-				text-align: center;
-			}
-		}
-	}
-
-	.myForm {
-		width: 100%;
-		display: grid;
-		grid-template-columns: 1fr 1fr;
-		gap: var(--large-gutter) var(--small-gutter);
-		border: 1px solid var(--fill-secondary);
-		padding: var(--gutter) var(--small-gutter) var(--large-gutter) var(--small-gutter);
-		border: 1px solid var(--fill-primary);
-
-		.field {
-			display: flex;
-			flex-direction: column;
-			gap: var(--tiny-gutter);
-			grid-column: span 2;
-		}
-
-		input, select {
-			padding: var(--tiny-gutter);
-			background-color: var(--off-white);
-			color: var(--off-black);
-			border: 1px solid var(--grayish);
-			
-			&::placeholder {
-				color: var(--grayish);
-			}
-
-			&:focus {
-				outline: 3px solid var(--accent-primary);
-			}
-		}
-
-		select.calm-voice {
-			color: var(--grayish);
-		}
-
-		a.reset {
-			border: 1px solid var(--grayish);
-			padding: var(--small-gutter);
-			color: var(--grayish);
-			align-content: center;
-			text-align: center;
-
-			&:hover {
-				border-color: var(--fill-primary);
-				color: var(--ink-primary);
-			}
-		}
-
-		button {
-			padding: var(--small-gutter);
-			cursor: pointer;
-			background-color: var(--ok-lightblue);
-			border: none;
-			transition: background-color 0.4s ease-in-out;
-
-			&:hover {
-				/*ok-lightblue that's slightly lighter*/
-				background-color: hsl(207.11 68.53% 35%);
-			}
-		}
-	}	
 }
 
 @media (prefers-color-scheme: dark) {

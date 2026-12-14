@@ -6,7 +6,7 @@
 	}
 ?>
 
-<!-- Chapter 2 Exercise 1: Saying Hello -->
+<!-- Chapter 6 Exercise 30: Multiplication Table -->
 <form method="POST" class="myForm">
 	<div class="field">
 		<label for="baseNumber" class="direction-voice">Choose a base number</label>
