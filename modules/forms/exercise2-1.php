@@ -2,7 +2,7 @@
 	$name = "Tahir";
 
 	if ( isset($_POST["submitted"]) ) {
-		$name = $_POST["name"]; 
+		$name = htmlspecialchars(trim($_POST["name"])); 
 	}
 ?>
 

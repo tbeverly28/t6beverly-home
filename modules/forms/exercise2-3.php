@@ -3,8 +3,8 @@
 	$author = "";
 
 	if ( isset($_POST["submitted"]) ) {
-		$quote = $_POST["quote"]; 
-		$author = $_POST["author"]; 
+		$quote = htmlspecialchars($_POST["quote"]); 
+		$author = htmlspecialchars($_POST["author"]); 
 	}
 ?>
 

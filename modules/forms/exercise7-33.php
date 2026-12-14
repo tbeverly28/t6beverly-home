@@ -3,7 +3,7 @@
 	$responses = ["yes","no","maybe"];
 
 	if ( isset($_POST["submitted"]) ) {
-		$question = $_POST["question"];
+		$question = htmlspecialchars($_POST["question"]);
 	}
 ?>
 
@@ -23,7 +23,8 @@
 <div class="output">
 	<picture class="img-container">	
 		<?php 
-			if ( !empty($question) ) {
+			// ask me a question not a statement!
+			if ( !empty($question) && str_ends_with($question,"?") ) {
 				$index = array_rand($responses, 1);
 				$response = $responses[$index];
 		?> 

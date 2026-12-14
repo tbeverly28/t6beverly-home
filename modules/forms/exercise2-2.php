@@ -2,7 +2,7 @@
 	$input = "test";
 
 	if ( isset($_POST["submitted"]) ) {
-		$input = $_POST["input"]; 
+		$input = htmlspecialchars($_POST["input"]); 
 	}
 ?>
 

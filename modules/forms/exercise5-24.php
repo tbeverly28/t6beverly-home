@@ -3,8 +3,8 @@
 	$word2 = "I";
 
 	if ( isset($_POST["submitted"]) ) {
-		$word1 = $_POST["word1"];
-		$word2 = $_POST["word2"];
+		$word1 = htmlspecialchars(trim($_POST["word1"]));
+		$word2 = htmlspecialchars(trim($_POST["word2"]));
 	}
 ?>
 

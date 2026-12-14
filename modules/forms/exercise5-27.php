@@ -5,10 +5,10 @@
 	$zip = "1";
 
 	if ( isset($_POST["submitted"]) ) {
-		$first = $_POST["first"];
-		$last = $_POST["last"];
-		$empID = $_POST["empID"];
-		$zip = $_POST["zip"];
+		$first = htmlspecialchars(trim($_POST["first"]));
+		$last = htmlspecialchars(trim($_POST["last"]));
+		$empID = htmlspecialchars(trim($_POST["empID"]));
+		$zip = htmlspecialchars(trim($_POST["zip"]));
 	}
 ?>
 
@@ -17,7 +17,7 @@
 	<div class="field">
 		<label class="direction-voice">
 			First Name 
-			<span class="quiet-voice special">(Minimum 2 Letter)</span>
+			<span class="quiet-voice special">(Minimum 2 Letters)</span>
 		</label>
 
 		<input type="text" class="calm-voice" name="first" value='<?=$first?>' required>
@@ -26,7 +26,7 @@
 	<div class="field">
 		<label class="direction-voice">
 			Last Name 
-			<span class="quiet-voice special">(Minimum 2 Letter)</span>
+			<span class="quiet-voice special">(Minimum 2 Letters)</span>
 		</label>
 
 		<input type="text" class="calm-voice" name="last" value='<?=$last?>' required>
@@ -59,8 +59,10 @@
 	<h3 class="attention-voice">output</h3>
 
 	<!-- using inline ternary op for this -->
-	<p class='calm-voice special'><?=isValidName($first) ? "First name is valid" : "First name is invalid"?></p>
-	<p class='calm-voice special'><?=isValidName($last) ? "Last name is valid" : "Last name is invalid"?></p>
-	<p class='calm-voice special'><?=isValidEmployeeID($empID) ? "Employee ID is valid" : "Employee ID is invalid"?></p>
-	<p class='calm-voice special'><?=isValidZip($zip) ? "ZIP Code is valid" : "ZIP Code is invalid"?></p>
+	<div>
+		<p class='calm-voice special'><?=isValidName($first) ? "First name is valid" : "First name is invalid"?></p>
+		<p class='calm-voice special'><?=isValidName($last) ? "Last name is valid" : "Last name is invalid"?></p>
+		<p class='calm-voice special'><?=isValidEmployeeID($empID) ? "Employee ID is valid" : "Employee ID is invalid"?></p>
+		<p class='calm-voice special'><?=isValidZip($zip) ? "ZIP Code is valid" : "ZIP Code is invalid"?></p>
+	</div>
 </div>

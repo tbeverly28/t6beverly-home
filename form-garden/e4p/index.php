@@ -49,7 +49,9 @@
 			}
 
 			function isValidName($name) {
-				return preg_match('/^[A-z]{2,}$/',$name);
+				// preg_match('/^[A-z]{2,}$/',$name) <- no. 
+				// https://stackoverflow.com/a/2385811 for all my X Æ A-12 out there 
+				return $name !== '' && strlen($name) >= 2;
 			}
 
 			function isValidEmployeeID($id) {

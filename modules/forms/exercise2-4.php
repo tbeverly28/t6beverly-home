@@ -6,10 +6,10 @@
 	$template = 1;
 
 	if ( isset($_POST["submitted"]) ) {
-		$noun = $_POST["noun"];
-		$verb = $_POST["verb"];
-		$adj = $_POST["adj"];
-		$adverb = $_POST["adverb"];
+		$noun = htmlspecialchars(trim($_POST["noun"]));
+		$verb = htmlspecialchars(trim($_POST["verb"]));
+		$adj = htmlspecialchars(trim($_POST["adj"]));
+		$adverb = htmlspecialchars(trim($_POST["adverb"]));
 		$template = intval($_POST["template"]);
 	}
 ?>
