@@ -7,6 +7,7 @@
 :root {
 	--offw-hsl-light: 97.65%;
 	--offb-hsl-light: 7.84%;
+	--oklb-hsl-darker: hsl(207.11, 68.53%, 57.37%%);
 	/* my colors */
 	--off-white: #f9f9f9;
 	--off-black: #141414;
@@ -150,11 +151,17 @@ inner-column {
 		.output {
 			display: flex;
 			flex-direction: column;
-			gap: var(--gutter);
+			gap: var(--large-gutter);
 			overflow-wrap: anywhere;
 			width: 100%;
 			padding: var(--gutter) var(--gutter) var(--huge-gutter) var(--gutter);
 			border: 1px solid var(--fill-primary);
+
+			> div {
+				display: flex;
+				flex-direction: column;
+				gap: var(--small-gutter);
+			}
 
 			&:has(.simple-grid) {
 				padding-inline: var(--tiny-gutter);
@@ -209,7 +216,7 @@ inner-column {
 			.field {
 				display: flex;
 				flex-direction: column;
-				gap: var(--tiny-gutter);
+				gap: var(--small-gutter);
 				grid-column: span 2;
 			}
 
@@ -230,6 +237,32 @@ inner-column {
 
 			select.calm-voice {
 				color: var(--grayish);
+			}
+
+			.options-list {
+				display: flex;
+				flex-direction: column;
+				gap: var(--tiny-gutter);
+			}
+
+			.option label {
+				text-transform: capitalize;
+				cursor: pointer;
+				display: flex;
+				flex-direction: row;
+				align-items: center;
+				gap: var(--tiny-gutter);
+			}
+
+			input[type="checkbox"] {
+				accent-color: var(--oklb-hsl-darker);
+			  	width: 1em;
+			  	height: 1em;
+			  	cursor: pointer;
+
+				&:focus {
+					outline: initial;
+				}
 			}
 
 			a.reset {
@@ -510,7 +543,7 @@ a {
 button {
 	background: none;
 	border: none;
-	/*cursor: pointer;*/
+	cursor: pointer;
 }
 
 

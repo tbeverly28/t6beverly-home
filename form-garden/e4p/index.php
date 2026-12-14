@@ -64,6 +64,12 @@
 				return preg_match('/^\d{4}-(0[1-9]|1[0-2])-(0[1-9]|[12][0-9]|3[01])$/',$dob);
 			}
 
+			function setState($isChecked) {
+				if ($isChecked) {
+					return 'checked';
+				}
+			}
+
 			if ($id !== null && isset($exercises[$id])) {
 				$exercise = $exercises[$id];
 				$subtitle = "E4P Chapter: " . $exercise['chapter'] . " Exercise " . $exercise['number'];
