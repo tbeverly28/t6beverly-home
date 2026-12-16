@@ -7,9 +7,7 @@
 			include('../../site-head.php');
 			require '../e4pexercises.php';
 
-			$id = $_GET['id'] ?? null;
-			$subtitle = "error";
-			$title = "exercise not found";
+			$currentId = $_GET['id'] ?? null;
 
 			function add($num1, $num2) {
 				return $num1 + $num2;
@@ -72,7 +70,7 @@
 				}
 			}
 
-			if ($id !== null && isset($exercises[$id])) {
+			if ($id !== null && isset($exercises[$currentId])) {
 				$exercise = $exercises[$id];
 				$subtitle = "E4P Chapter: " . $exercise['chapter'] . " Exercise " . $exercise['number'];
 				$title = trim($exercise['name']);
@@ -90,6 +88,7 @@
 		<main class="page-content">
 			<section class="page-section">
 				<inner-column class="small for-forms">
+					<?php include('../more-forms.php')?>
 					<?php include ROOT_PATH . "/modules/forms/exercise{$exercise['chapter']}-{$exercise['number']}.php"; ?>
 				</inner-column>
 			</section>
@@ -99,8 +98,8 @@
 			<section class="page-header">
 				<inner-column class="small">
 					<div class="headers">
-						<h2 class="special"><?=$subtitle?></h2>
-						<h1 class="title"><?=$title?></h1>
+						<h2 class="special">error 404</h2>
+						<h1 class="title">exercise not found</h1>
 					</div>	
 				</inner-column>
 			</section>

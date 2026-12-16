@@ -4,28 +4,45 @@
 	if ( isset($_POST["submitted"]) ) {
 		$input = htmlspecialchars($_POST["input"]); 
 	}
+
+	if ( isset($_POST["clear"]) ) {
+		$input = "";
+	}
 ?>
 
 <!-- Chapter 2 Exercise 2: Counting Characters -->
-<form method="POST" class="myForm">
-	<div class="field">
-		<label class="direction-voice">Input String</label>
-		<input type="text" class="calm-voice" name="input" value='<?=$input?>'>
+<form-wrapper class="slim">
+	<div class="output">
+		<?php
+			if ( isset($input) && $input !== '' ) { 
+				$count = strlen($input);
+		?>
+
+		<p class='calm-voice special'>"<?=$input?>" has <?=$count?> characters.</p>
+
+		<?php } ?>
+
+		<picture class="img-container">
+			<div class="theface"></div>
+		</picture>
 	</div>
 
-	<a href="form-garden/e4p?id=<?=$id?>" class="direction-voice reset">Reset</a>
+	<form method="POST" class="myForm">
+		<div class="field">
+			<label class="direction-voice">Input String</label>
+			<input type="text" class="calm-voice" name="input" value='<?=$input?>'>
+		</div>
 
-	<button type="submit" name="submitted" class="direction-voice">Submit</button>
-</form>
+		<div class="controls">
+			<?php if ( isset($_POST["submitted"]) ) { ?>
+				<p class="calm-voice confirmation">Submitted!</p>
+			<? } ?>
+			
+			<button type="submit" name="clear" class="direction-voice">Clear</button>
 
-<div class="output">
-	<h3 class="attention-voice">output</h3>
-	<?php
-		if ( isset($input) && $input !== '' ) { 
-			$count = strlen($input);
-	?>
+			<button type="submit" name="submitted" class="direction-voice submit">Submit</button>
+		</div>
+	</form>
+</form-wrapper>
 
-	<p class='calm-voice special'>"<?=$input?>" has <?=$count?> characters.</p>
 
-	<?php } ?>
-</div>
