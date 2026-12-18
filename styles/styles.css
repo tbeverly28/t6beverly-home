@@ -19,7 +19,8 @@
 	--off-white: #f9f9f9;
 	--off-black: #141414;
 	--ok-lightblue: #59A3E0;
-	--ok-green: #68C76F;
+	--my-green: #68C76F;
+	--my-red: #FE3D40;
 	--grayish: #A1A1A1;
 	--grayish-light: #DDDDDD;
 	--grayish-dark: #545454;
@@ -37,10 +38,11 @@
 	--fill-primary: var(--off-black);
 	--fill-secondary: var(--off-white);
 	--accent-primary: var(--ok-lightblue);
-	--accent-secondary: var(--ok-green);
+	--accent-secondary: var(--my-green);
+	--accent-tertiary: var(--my-red);
 
 	/* inks */
-	--ink-primary:  var(--off-black);
+	--ink-primary: var(--off-black);
 	--ink-secondary: var(--off-white);
 
 	/* sizes*/
@@ -71,16 +73,28 @@
 	position: absolute;
   	top: 0;
   	left: 0;
-  	transform: translateY(-150%);
-  	background: #f00;
- 	padding: 12px 16px;	
+  	background: var(--accent-tertiary);
+ 	padding: var(--small) var(--normal);	
  	text-decoration: none;
-  	z-index: 10;
+  	z-index: 20;
+
+  	/*https://www.a11yproject.com/posts/how-to-hide-content/*/
+  	clip: rect(0 0 0 0);
+	clip-path: inset(50%);
+	height: 1px;
+	width: 1px;
+	overflow: hidden;
+	position: absolute;
+	white-space: nowrap;
   	transition: transform 0.2s ease-in-out;
 
 	&:focus {
-		transform: translateY(0%);
 		outline: 3px solid var(--fill-primary);
+		clip: auto;
+		clip-path: none;
+		height: auto;
+		width: auto;
+		overflow: visible;
 	}
 
 	&.direction-voice {
@@ -384,7 +398,8 @@ form input::placeholder {
 form textarea,
 form textarea::placeholder {
 	font-family: "DM Sans", sans-serif;
-	font-size: var(--small);
+	/* small might be too small */
+	font-size: 0.875rem;
 	line-height: var(--reading-height);
 	font-weight: 300;
 	color: var(--grayish);
@@ -406,6 +421,10 @@ li::marker {
 		max-width: 75ch;
 		text-wrap: pretty;
 	}
+}
+
+em {
+	font-style: italic;
 }
 
 
@@ -479,6 +498,7 @@ img, svg {
 
 	&:has(.theface) {
 		width: 100%;
+		height: 100%;
 		max-width: none;
 		background-color: var(--accent-primary);
 		padding: 50px;
@@ -839,15 +859,8 @@ form-wrapper {
 	box-shadow: var(--fill-primary) 5px 5px;
 	border: 2px solid var(--fill-primary);
 
-	&.slim {}
-	&.wide {}
-
 	output {
 		grid-row: 1;
-		
-		.calm-voice {
-			padding: var(--tiny);
-		}		
 	}
 
 	.myForm {
@@ -855,11 +868,26 @@ form-wrapper {
 		border-top: 2px solid var(--fill-primary);
 		padding: var(--large) var(--tiny) var(--huge) var(--tiny);
 
+		.stretchy-wrapper {
+			grid-column: span 3;
+		}
+
+		&#e4Form .clear {
+			grid-column: span 3;
+			grid-row: 6;
+		}
+
+		&#e4Form .submitSuccess, 
+		&#e4Form .submitFail {
+			grid-column: span 3;
+			grid-row: 7;
+		}
+
 		.controls {
 			grid-template-columns: 1fr 1fr;
 			gap: var(--small);
 
-			.confirmation {
+			.submitSuccess, .submitFail {
 				grid-column: span 2;
 				grid-row: 2;
 			}
@@ -870,10 +898,13 @@ form-wrapper {
 			}
 
 			.submit {
-				box-shadow: var(--fill-primary) 2px 5px;
 				grid-column: 2;
 				grid-row: 1;
 			}
+		}
+
+		.submit {
+			box-shadow: var(--fill-primary) 2px 5px;
 		}
 	}
 
@@ -904,12 +935,90 @@ form-wrapper {
 	@container(min-width: 600px) {
 		box-shadow: var(--fill-primary) 10px 10px;
 		grid-template-columns: auto 1fr;
-		grid-template-rows: 1fr auto;
 
+		&.slim {
+			grid-template-rows: 1fr auto;
+
+			.more-forms {
+				grid-row: span 2;
+			}
+
+			.myForm {
+				grid-column: 2;
+			}
+		}
+
+		&.wide {
+			grid-template-rows: 40vh auto;
+
+			.more-forms {
+				grid-row: 1;
+				border-bottom: 2px solid var(--fill-primary);
+
+				.form-links {
+					padding-bottom: var(--small);
+					border-bottom: 1px dashed var(--grayish);
+				}
+			}
+
+			.myForm {
+				grid-column: span 2;
+				border-left: none;
+
+				&.wider {
+					grid-template-columns: repeat(6,1fr);
+				}
+
+				&#e4Form div.field {
+					grid-column: span 2;
+				}
+
+				&#e4Form .stretchy-wrapper {
+					grid-column: 3;
+					grid-row: 1 / 5;
+				}
+
+				&#e4Form .clear {
+					grid-column: 3;
+					grid-row: 5;
+				}
+
+				&#e4Form .submitSuccess, 
+				&#e4Form .submitFail {
+					grid-column: span 2;
+					grid-row: 5;
+				}
+
+				&#e27Form .controls {
+					grid-column: span 6;
+				}
+
+				&#e38Form div.field {
+					grid-column: span 2;
+				}
+
+				&#e38Form fieldset.field {
+					grid-column: 3;
+					grid-row: 1;
+				}
+
+				&#e45Form > div.field {
+					grid-column: span 2;
+				}
+
+				&#e45Form .stretchy-wrapper {
+					grid-column: 3;
+				}
+			}
+
+			output {
+				overflow-y: scroll;
+			}
+		}
+		
 		.more-forms {
 			gap: var(--small);
 			grid-column: 1;
-			grid-row: span 2;
 			border-top: none;
 			grid-template-columns: auto auto;
 			grid-template-rows: auto 1fr auto;
@@ -934,25 +1043,27 @@ form-wrapper {
 
 		output {
 			grid-column: 2;
+			grid-row: 1;
 			border-left: 2px solid var(--fill-primary);
-			border-bottom: 2px solid var(--fill-primary);
-
-			.calm-voice {
-				padding: var(--small);
-			}			
+			border-bottom: 2px solid var(--fill-primary);		
 		}
 
 		.myForm {
-			padding: var(--small) var(--normal) var(--large) var(--normal);
-			grid-column: 2;
+			padding: var(--small) var(--normal) var(--large) var(--normal);	
 			border-left: 2px solid var(--fill-primary);
 			border-top: none;
 
+			label {
+				flex-direction: row;
+				align-items: center;
+			}
+
 			.controls {
-				grid-template-columns: subgrid;
+				/*grid-template-columns: subgrid;*/
+				grid-template-columns: 1fr 1fr 1fr;
 				gap: inherit;
 
-				.confirmation {
+				.submitSuccess, .submitFail {
 					grid-column: 1;
 					grid-row: 1;
 				}
@@ -962,9 +1073,20 @@ form-wrapper {
 				}
 
 				.submit {
-					box-shadow: var(--fill-primary) 5px 5px;
 					grid-column: 3;
 				}
+			}
+
+			.submit {
+				box-shadow: var(--fill-primary) 5px 5px;
+			}
+
+			.clear {
+				grid-column: 3;
+			}
+
+			.submitSuccess, .submitFail {
+				grid-column: span 2;
 			}
 		}
 	}
@@ -980,6 +1102,7 @@ form-wrapper {
 
 	.form-links {
 		display: grid;
+		justify-content: space-between;
 		gap: var(--normal);
 		padding: 2px;
 		overflow-y: scroll;
@@ -1053,8 +1176,31 @@ output {
 	overflow-wrap: anywhere;
 	padding-block: var(--small);
 
-	&.wideface {
-		align-content: center;
+	&.fullscreen {
+		display: flex;
+		flex-direction: column;
+		gap: var(--normal);
+		padding: var(--small);
+
+		&:has(.theface) {
+			padding: 0;
+		}
+
+		.theface {
+			float: none;
+			margin: 0;
+			border: none;
+			aspect-ratio: auto;
+			width: auto;
+			display: flex;
+			justify-content: center;
+			align-items: center;
+			min-height: 50px;
+		}
+
+		.special {
+			color: var(--ink-primary);
+		}
 	}
 
 	.theface {
@@ -1064,16 +1210,17 @@ output {
 		border-left: 0;
 		float: left;
 		margin-right: var(--small);
-		margin-bottom: var(--small);
 	}
 
 	.calm-voice {
 		font-size: var(--medium);
+		padding-inline: var(--small);
 	}
 
 	.simple-grid {
 		border-top: 1px solid var(--grayish);
 		border-right: 1px solid var(--grayish);
+		width: 100%;
 
 		tbody {
 			display: grid;
@@ -1098,10 +1245,6 @@ output {
 	grid-template-columns: 1fr 1fr 1fr;
 	width: 100%;
 
-	&.wider {
-		grid-template-columns: repeat(6,1fr);
-	}
-
 	.field {
 		display: flex;
 		flex-direction: column;
@@ -1109,15 +1252,20 @@ output {
 		grid-column: span 3;
 	}
 
+	.option label {
+		font-size: var(--medium);
+		flex-direction: row;
+		align-items: center;
+	}
+
 	label {
 		text-transform: capitalize;
 		display: flex;
-		flex-direction: row;
-		align-items: center;
+		flex-direction: column;
 		gap: var(--tiny);
 	}
 
-	input, select {
+	input, select, textarea {
 		border: 2px solid var(--fill-primary);
 		background-color: var(--off-white);
 		padding: 0 var(--tiny);
@@ -1136,7 +1284,8 @@ output {
 		}
 	}
 
-	input[type='checkbox'] {
+	input[type='checkbox'],
+	input[type='radio'] {
 		accent-color: var(--oklb-hsl-darker);
 		cursor: pointer;
 		aspect-ratio: 1;
@@ -1145,6 +1294,20 @@ output {
 		&:focus {
 			outline: initial;
 		}
+	}
+
+	textarea {
+		resize: vertical;
+		field-sizing: content;
+		min-height: calc(4lh + var(--normal));
+		max-height: calc(10lh + var(--normal));
+	}
+
+	.stretchy-wrapper {
+		display: flex;
+		flex-direction: column;
+		justify-content: space-between;
+		gap: inherit;
 	}
 
 	.options-list {
@@ -1157,52 +1320,64 @@ output {
 		display: grid;
 		grid-column: span 3;
 		padding-top: var(--normal);
+	}
 
-		.confirmation {
-			height: var(--interactable-size);
-			display: flex;
-			align-items: center;
-			justify-content: center;
-			padding: var(--small);
-			background-color: #68C76F;
-			color: var(--off-black);
+	.submitSuccess, .submitFail {
+		height: var(--interactable-size);
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		padding: var(--small);
+		color: var(--off-black);
+	}
+
+	.submitSuccess {
+		background-color: var(--accent-secondary);
+	}
+
+	.submitFail {
+		background-color: var(--accent-tertiary);
+	}
+
+	.formError {
+		color: var(--accent-tertiary);
+		grid-column: span 3;
+	}
+
+	.clear {
+		height: var(--interactable-size);
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		padding: var(--small);
+		border: 1px solid var(--grayish);
+
+		&.direction-voice {
+			color: var(--grayish);
 		}
 
-		.clear {
-			height: var(--interactable-size);
-			display: flex;
-			align-items: center;
-			justify-content: center;
-			padding: var(--small);
-			border: 1px solid var(--grayish);
+		&:hover {
+			border-color: var(--grayish-alt);
 
 			&.direction-voice {
-				color: var(--grayish);
-			}
-
-			&:hover {
-				border-color: var(--grayish-alt);
-
-				&.direction-voice {
-					color: var(--grayish-alt);
-				}
+				color: var(--grayish-alt);
 			}
 		}
+	}
 
-		.submit {
-			height: var(--interactable-size);
-			display: flex;
-			align-items: center;
-			justify-content: center;
-			padding: var(--small);
-			border: 1px solid var(--fill-primary);
-			transition: background-color 0.2s ease, border 0.2s ease, box-shadow 0.2s ease;
+	.submit {
+		height: var(--interactable-size);
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		padding: var(--small);
+		border: 1px solid var(--fill-primary);
+		transition: background-color 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
 
-			&:hover {
-				background-color: var(--accent-primary);
-				border: none;
-				box-shadow: none;
-			}
+		&:hover {
+			background-color: var(--accent-primary);
+			border-color: var(--accent-primary);
+			box-shadow: none;
 		}
 	}
 }
