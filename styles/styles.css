@@ -557,8 +557,8 @@ img, svg {
 	display: grid;
 	grid-template-columns: 1fr;
 	grid-template-rows: 1fr repeat(3, auto);
-	gap: var(--normal);
-	padding: var(--normal);
+	gap: var(--medium);
+	padding: var(--huge) var(--normal);
 	
 	.special {
 		font-size: 1em;
@@ -570,24 +570,31 @@ img, svg {
 	}
 
 	.body-text {
-		padding-bottom: var(--normal);
-		grid-row: 3;
+		grid-row: 4;
 		display: flex;
 		flex-direction: column;
 	}
 
+	.calm-voice {
+		text-align: justify;
+		hyphens: auto;
+	}
+
 	.external-links {
-		grid-row: 4;
-		padding-bottom: var(--normal);
+		grid-row: 3;
 	}
 
 	@container (min-width: 850px) {
 		grid-template-columns: auto 1fr;
 		grid-template-rows: 1fr auto auto;
-		padding: 0 var(--huge);
+		padding: var(--huge);
+
+		.body-text {
+			grid-row: 3;
+		}
 
 		.external-links {
-			padding-bottom: var(--huge);
+			grid-row: 4;
 		}
 	}
 

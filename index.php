@@ -17,15 +17,13 @@
 	</head>
 	<body class="business-card">
 		<main class="page-content">
+			<!-- <div class="theface"></div> -->
+			
 			<h1 class="title">Tahir Beverly</h1>
 
 			<section class="body-text">
 				<p class="calm-voice">
-					I recently graduated with a bachelor’s in Computer Science from the University of Maryland, College Park during the "great" boom of artificial intelligence. <a class="special inline" href="https://youtu.be/QGmhLtsK2ZQ?si=lAwUV105YtpWiPt2" target="_blank">They took our jobs!</a> Like every 20-something year old, I'm still trying to figure out my place in the world. All jokes aside, there's one thing I know for sure: "People don't buy what you do, they buy why you do it" — Simon Sinek
-				</p>
-
-				<p class="calm-voice">
-					Why am I doing this in the first place? The money? Well... yes because I will eventually have to "put food on the table", as us non 1-percenters say, but I chose this specific field for a reason. Not because I thought I could potentially be sitting at a desk making 6+ figures doing nothing all day, but because I want to live and breathe design, tech, nature, art and culture. Whatever that means and as corny as it sounds, I want to make design a part of my everyday life. My <span class="special">raison d'etre</span> is to make interacting with technology simple, memorable, and exciting without the intrusive, disruptive, and rather "disgusting" side-effects (I'm looking at you AI "food" menus). Designers are the chefs who feed our eyes, and <span class="special">good design</span> is the special seasoning we need to enjoy life.
+					I recently graduated with a bachelor’s in Computer Science from the University of Maryland, College Park during the "great" boom of artificial intelligence. <a class="special inline" href="https://youtu.be/QGmhLtsK2ZQ?si=lAwUV105YtpWiPt2" target="_blank">They took our jobs!</a> All jokes aside, it's important to remember: "People don't buy what you do, they buy why you do it" — Simon Sinek. In this age where, theoretically, anyone can generate anything, my goal as a designer and developer is to deliver you a diamond from a pile of plastics. Interacting with technology should simple, memorable, and exciting.
 				</p>
 			</section>
 			
