@@ -12,12 +12,11 @@ body {
 	--accent-primary: var(--shaleBrown);
 	--accent-secondary: var(--portabelloBrown);
 	--accent-tertiary: var(--horseradish);
-	--ink-tertiary: dimgray;
 
 	display: flex;
 	flex-direction: column;
-	gap: var(--large-gutter);
-	padding-bottom: var(--large-gutter);
+	gap: var(--large);
+	padding-bottom: var(--large);
 
 	li > section {
 		background-color: var(--fill-secondary);
@@ -50,7 +49,7 @@ body {
 	.headings {
 		display: flex;
 		flex-direction: column;
-		gap: var(--tiny-gutter);
+		gap: var(--tiny);
 	}
 
 	.standard-button {
@@ -91,15 +90,15 @@ body {
 
 	.standard-nav {
 		box-shadow: 0 2px 1px var(--fill-primary);
-		padding: var(--gutter);
+		padding: var(--normal);
 		background-color: var(--fill-secondary);
 	}
 
 	.even-nav {
 		display: grid;
 		grid-template-columns: auto auto 1fr auto auto;
-		padding: var(--small-gutter) var(--gutter);
-		gap: var(--small-gutter);
+		padding: var(--small) var(--normal);
+		gap: var(--small);
 
 		.links {
 			display: none;
@@ -121,7 +120,7 @@ body {
 
 		@container (min-width: 700px) {
 			grid-template-columns: auto 1fr auto auto auto;
-			padding: var(--gutter) var(--large-gutter);
+			padding: var(--normal) var(--large);
 
 			.menu-dropdown {
 				display: none;
@@ -150,7 +149,7 @@ body {
 	.links {
 		display: flex;
 		flex-direction: row;
-		gap: var(--gutter);
+		gap: var(--normal);
 	}
 
 	.link {
@@ -169,7 +168,7 @@ body {
 		display: flex;
 		flex-direction: row;
 		align-items: center;
-		gap: var(--small-gutter);
+		gap: var(--small);
 	}
 
 	text-wrapper {
@@ -180,12 +179,12 @@ body {
 	metadata-card {
 		display: grid;
 		grid-template-columns: 1fr auto;
-		gap: var(--small-gutter) var(--gutter);
-		padding: var(--gutter);
+		gap: var(--small) var(--normal);
+		padding: var(--normal);
 		align-items: center;
 
 		.direction-voice {
-			padding-bottom: var(--small-gutter);
+			padding-bottom: var(--small);
 			border-bottom: 1px solid var(--fill-primary);
 			grid-column: span 2;
 		}
@@ -198,11 +197,11 @@ body {
 			.data-1 {
 				display: flex;
 				flex-direction: row;
-				gap: var(--large-gutter);
+				gap: var(--large);
 				li {
 					display: flex;
 					flex-direction: column;
-					gap: var(--tiny-gutter);
+					gap: var(--tiny);
 				}
 			}
 
@@ -217,8 +216,8 @@ body {
 	sample-card {
 		display: flex;
 		flex-direction: column;
-		gap: var(--small-gutter);
-		padding: var(--large-gutter) var(--gutter);
+		gap: var(--small);
+		padding: var(--large) var(--normal);
 		border: 2px solid var(--fill-primary);	
 		border-radius: 10px;
 	}
@@ -230,20 +229,20 @@ body {
 
 		content-wrapper {
 			display: block;
-			padding: var(--small-gutter);
+			padding: var(--small);
 
 			.headings {
-				padding-bottom: var(--gutter);
+				padding-bottom: var(--normal);
 			}
 
 			@container (min-width: 420px) {
 				display: flex;
 				flex-direction: row;
-				padding: var(--gutter) var(--small-gutter);
-				gap: var(--gutter);
+				padding: var(--normal) var(--small);
+				gap: var(--normal);
 
 				.headings {
-					padding-inline: var(--gutter);
+					padding-inline: var(--normal);
 				}
 			}
 		}
@@ -253,7 +252,7 @@ body {
 			height: 150px;
 			border-top-right-radius: 16px;
 			background-color: var(--fill-primary);
-			padding: var(--small-gutter) var(--tiny-gutter);
+			padding: var(--small) var(--tiny);
 
 			/*hide scrollbar - https://www.w3schools.com/howto/howto_css_hide_scrollbars.asp*/
 			-ms-overflow-style: none;
@@ -270,7 +269,7 @@ body {
 				border-top-right-radius: 0;
 				border-top-left-radius: 16px;
 				border-bottom-right-radius: 16px;
-				padding: var(--small-gutter);
+				padding: var(--small);
 			}
 		}
 	}
@@ -283,8 +282,8 @@ body {
 		&.proper {
 			display: flex;
 			flex-direction: column;
-			padding: 0 var(--gutter);
-			gap: var(--gutter);
+			padding: 0 var(--normal);
+			gap: var(--normal);
 			justify-content: center;
 			align-items: center;
 		}
@@ -293,7 +292,7 @@ body {
 			display: flex;
 			flex-direction: column;
 			justify-content: space-between;
-			padding: var(--small-gutter) var(--gutter);
+			padding: var(--small) var(--normal);
 
 			.quiet-voice {
 				font-size: var(--tiny-font);
@@ -313,7 +312,7 @@ body {
 			.attention-voice {
 				writing-mode: sideways-rl;
 				text-align: center;
-				padding: var(--gutter);
+				padding: var(--normal);
 			}
 		}
 
@@ -327,7 +326,7 @@ body {
 			}
 
 			.calm-voice {
-				padding: var(--gutter);
+				padding: var(--normal);
 			}
 		}
 
@@ -335,8 +334,8 @@ body {
 			display: flex;
 			flex-direction: column;
 			justify-content: center;
-			padding: 0 var(--gutter);
-			gap: var(--small-gutter);
+			padding: 0 var(--normal);
+			gap: var(--small);
 		}
 	}
 }
@@ -345,6 +344,5 @@ body {
 	.layout-garden .page-section > ul {
 		--accent-primary: var(--horseradish);
 		--accent-tertiary: var(--shaleBrown);
-		--ink-tertiary: silver;
 	}	
 }
