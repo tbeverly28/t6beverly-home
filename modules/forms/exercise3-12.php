@@ -41,7 +41,7 @@
 			Principal
 			<span class="quiet-voice special">(Initial Amount)</span>
 		</label>
-		<input id="e12Principal" type="number" class="calm-voice" name="principal" value='<?=$principal?>' min='0'>
+		<input id="e12Principal" type="number" class="calm-voice" name="principal" value='<?=$principal?>' min='0' step='0.01' inputmode='decimal'>
 	</div>
 
 	<div class="field">
@@ -49,7 +49,7 @@
 			Interest Rate 
 			<span class="quiet-voice special">(Annual)</span>
 		</label>
-		<input id="e12Interest" type="number" class="calm-voice" name="interest" value='<?=$interest?>' step = '0.1'>
+		<input id="e12Interest" type="number" class="calm-voice" name="interest" value='<?=$interest?>' step = '0.01' inputmode='decimal'>
 	</div>
 
 	<div class="field">
@@ -57,7 +57,7 @@
 			Years
 			<span class="quiet-voice special">(Number of years invested)</span>
 		</label>
-		<input id="e12Years" type="number" class="calm-voice" name="years" value='<?=$years?>' min='0'>
+		<input id="e12Years" type="number" class="calm-voice" name="years" value='<?=$years?>' min='0' inputmode='numeric'>
 	</div>
 
 	<?php require('../controls.php')?>

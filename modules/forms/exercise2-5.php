@@ -43,7 +43,7 @@
 			Number 1
 			<span class="quiet-voice special">(100 Max)</span>
 		</label>
-		<input id="e5Num1" type="number" class="calm-voice" name="num1" value='<?=$num1?>' max='100'>
+		<input id="e5Num1" type="number" class="calm-voice" name="num1" value='<?=$num1?>' step='0.01' max='100' inputmode='decimal'>
 	</div>
 
 	<div class="field">
@@ -51,7 +51,7 @@
 			Number 2
 			<span class="quiet-voice special">(100 Max)</span>
 		</label>
-		<input id="e5Num2" type="number" class="calm-voice" name="num2" value='<?=$num2?>' max='100'>
+		<input id="e5Num2" type="number" class="calm-voice" name="num2" value='<?=$num2?>' step='0.01' max='100' inputmode='decimal'>
 	</div>
 
 	<?php require('../controls.php')?>
