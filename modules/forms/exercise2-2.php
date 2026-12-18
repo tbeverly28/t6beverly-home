@@ -1,48 +1,39 @@
 <?php 
-	$input = "test";
+	$text = "test";
 
-	if ( isset($_POST["submitted"]) ) {
-		$input = htmlspecialchars($_POST["input"]); 
+	if ($submitted) {
+		$text = htmlspecialchars(trim($_POST["text"])); 
 	}
 
-	if ( isset($_POST["clear"]) ) {
-		$input = "";
+	if ($cleared) {
+		$text = "";
 	}
 ?>
 
 <!-- Chapter 2 Exercise 2: Counting Characters -->
-<form-wrapper class="slim">
-	<div class="output">
-		<?php
-			if ( isset($input) && $input !== '' ) { 
-				$count = strlen($input);
-		?>
+<output>
+	<div class="theface"></div>
 
-		<p class='calm-voice special'>"<?=$input?>" has <?=$count?> characters.</p>
+	<?php
+		if ( isset($text) && $text !== '' ) { 
+			$count = strlen($text);
+	?>
 
-		<?php } ?>
+	<p class='calm-voice special'>"<?=$text?>" contains <?=$count?> characters. Thank you ࿐ ࿔*:･ﾟ</p>
 
-		<picture class="img-container">
-			<div class="theface"></div>
-		</picture>
+	<?php } else {
+		$failed = true;
+		$errorMsg = "Text must be non-empty.";
+	}?>
+</output>
+
+<form method="POST" class="myForm">
+	<div class="field">
+		<label for="e4Text" class="direction-voice">Enter text</label>
+		<input id="e4Text" type="text" class="calm-voice" name="text" value='<?=$text?>'>
 	</div>
 
-	<form method="POST" class="myForm">
-		<div class="field">
-			<label class="direction-voice">Input String</label>
-			<input type="text" class="calm-voice" name="input" value='<?=$input?>'>
-		</div>
-
-		<div class="controls">
-			<?php if ( isset($_POST["submitted"]) ) { ?>
-				<p class="calm-voice confirmation">Submitted!</p>
-			<? } ?>
-			
-			<button type="submit" name="clear" class="direction-voice">Clear</button>
-
-			<button type="submit" name="submitted" class="direction-voice submit">Submit</button>
-		</div>
-	</form>
-</form-wrapper>
+	<?php require('../controls.php')?>
+</form>
 
 

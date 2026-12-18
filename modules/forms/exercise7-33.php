@@ -2,25 +2,17 @@
 	$question = "";
 	$responses = ["yes","no","maybe"];
 
-	if ( isset($_POST["submitted"]) ) {
+	if ($submitted) {
 		$question = htmlspecialchars($_POST["question"]);
+	}
+
+	if ($cleared) {
+		$question = "";
 	}
 ?>
 
 <!-- Chapter 7 Exercise 33: Magic 8 Ball -->
-<form method="POST" class="myForm">
-	<div class="field">
-		<label for="e33Question" class="direction-voice">What would you like to know?</label>
-
-		<input id="e33Question" type="text" class="calm-voice" name="question" value='<?=$question?>' placeholder='Will I become a great designer?' required>
-	</div>
-
-	<a href="form-garden/e4p?id=<?=$id?>" class="direction-voice reset">Reset</a>
-
-	<button type="submit" name="submitted" class="direction-voice">Submit</button>
-</form>
-
-<div class="output">
+<output class="fullscreen">
 	<picture class="img-container">	
 		<?php 
 			// ask me a question not a statement!
@@ -30,10 +22,23 @@
 		?> 
 				<div class="theface" style="background-image: none">
 					<p class='title special'><?=$response?></p>
-		<?php 
-			} else { ?> 
-				<div class="theface">
-			<?php } ?>
 				</div>
+		<?php 
+			} else { 
+				$failed = true;
+				$errorMsg = "Questions only.";
+			?> 
+				<div class="theface"></div>
+			<?php } ?>
 	</picture>
-</div>
+</output>
+
+<form method="POST" class="myForm">
+	<div class="field">
+		<label for="e33Question" class="direction-voice">What would you like to know?</label>
+		<input id="e33Question" type="text" class="calm-voice" name="question" value='<?=$question?>' placeholder='Will I become a great designer?' required>
+	</div>
+
+	<?php require('../controls.php')?>
+</form>
+

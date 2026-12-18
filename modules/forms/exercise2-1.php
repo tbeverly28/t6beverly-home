@@ -1,47 +1,33 @@
 <?php 
-	$name = "Tahir";
-
-	if ( isset($_POST["submitted"]) ) {
-		$name = htmlspecialchars(trim($_POST["name"])); 
-	}
+	$name = "Visitor";
 
 	if ( isset($_POST["clear"]) ) {
 		$name = "";
 	}
+
+	if ( $submitted && isset($name) ) {
+		$name = htmlspecialchars( trim($_POST["name"]) ); 
+		// unset($_POST["clear"]);
+	}
 ?>
 
 <!-- Chapter 2 Exercise 1: Saying Hello -->
-<form-wrapper class="slim">
-	<div class="output">
-		<?php if ( isset($name) && $name !== '' ) { ?>
+<output>
+	<div class="theface"></div>
 
-		<p class='calm-voice special'>Hello, <?=$name?>, nice to meet you!</p>
-		
-		<?php } ?>
+	<?php if ($name !== '') { ?>
+	<p class='calm-voice special'>Thank you for gracing us with your prescence, <?=$name?>. Nice to meet you.</p>
+	<?php } else {
+		$failed = true;
+		$errorMsg = "Name must be non-empty.";
+	} ?>
+</output>
 
-		<picture class="img-container">
-			<div class="theface"></div>
-		</picture>
+<form method="POST" class="myForm">
+	<div class="field">
+		<label for="e1Name" class="direction-voice">Name</label>
+		<input id="e1Name" type="text" class="calm-voice" name="name" value='<?=$name?>'>
 	</div>
 
-	<form method="POST" class="myForm">
-		<div class="field">
-			<label class="direction-voice">Name</label>
-			<input type="text" class="calm-voice" name="name" value='<?=$name?>'>
-		</div>
-
-
-		<div class="controls">
-			<?php if ( isset($_POST["submitted"]) ) { ?>
-				<p class="calm-voice confirmation">Submitted!</p>
-			<? } ?>
-			
-			<button type="submit" name="clear" class="direction-voice">Clear</button>
-
-			<button type="submit" name="submitted" class="direction-voice submit">Submit</button>
-		</div>
-	</form>
-</form-wrapper>
-
-
-
+	<?php require('../controls.php')?>
+</form>

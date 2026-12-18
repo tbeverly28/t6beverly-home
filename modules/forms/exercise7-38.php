@@ -1,3 +1,4 @@
+<!-- WIDER -->
 <?php
 	// try these with different languages? 
 
@@ -28,22 +29,50 @@
 	];
 	
 	$strings = "7 ALIEN fantasticMRFox perfect-blue oceans 11 \$oundofMetal TEXASCHAINSAW2 hEreditary the-substance sorryTObotherYou GETOUT High&Low logan ParaNorman ALIEN5 bottlerocket";
-	$myFilters = [];
-
-	if ( isset($_POST["submitted"]) ) {
+	
+	if ($submitted) {
 		$strings = htmlspecialchars(trim($_POST["strings"]));
+	}
+
+	if ($cleared) {
+		$strings = "";
 	}
 ?>
 
 <!-- Chapter 7 Exercise 38: Filter Strings -->
-<form method="POST" class="myForm">
+<output>
+	<div class="theface"></div>
+
+	<?php 
+		if ($strings == "") {
+			$failed = true;
+			$errorMsg = "Text area must not be empty.";
+		} else { ?>
+			<h3 class="attention-voice">filtered output</h3>
+			<?php
+				$stringList = explode(" ",$strings);
+
+				foreach ($filters as $filter) {
+					$name = $filter['name'];
+					$function = $filter['function'];
+
+					if (array_key_exists($name, $_POST)) {
+						$stringList = array_filter($stringList, $function);
+					} 
+				}
+			?>
+			<p class="calm-voice special"><?=implode(" ", $stringList)?></p>
+		<?php } ?>
+</output>
+
+<form method="POST" class="myForm" id="e38Form">
 	<div class="field">
-		<label for="e33Strings" class="direction-voice">Enter a group of strings, separated by spaces</label>
-		<input id="e33Strings" type="text" class="calm-voice" name="strings" value='<?=$strings?>' required>
+		<label for="e38Strings" class="direction-voice">Enter text</label>
+		<textarea id="e38Strings" type="text" class="calm-voice" name="strings" required><?=$strings?></textarea>
 	</div>
 
-	<div class="field">
-		<label class="direction-voice">Filters</label>
+	<fieldset class="field">
+		<legend class="direction-voice">Filters</legend>
 		<ol class="options-list">	
 			<?php 
 				foreach($filters as $filter) {
@@ -56,40 +85,15 @@
 							type="checkbox" 
 							name="<?=$name?>"  
 							value="<?=$name?>"
-							<?=setState( isset($_POST[$name]) )?>>
+							<?=setState( isset($_POST[$name]), 'checked' )?>>
 
 						only <?=$name?>		
 					</label>
 				</li>
 			<?php }?>
 		</ol>	
-	</div>
+	</fieldset>
 
-	<a href="form-garden/e4p?id=<?=$id?>" class="direction-voice reset">Reset</a>
-
-	<button type="submit" name="submitted" class="direction-voice">Submit</button>
+	<?php require('../controls.php')?>
 </form>
 
-<div class="output">
-	<div>	
-		<h3 class="attention-voice">your string</h3>
-		<p class="calm-voice special" style="color:var(--grayish);"><?=$strings?></p>
-	</div>
-	
-	<div>	
-		<h3 class="attention-voice">filtered output</h3>
-		<?php
-			$stringList = explode(" ",$strings);
-
-			foreach ($filters as $filter) {
-				$name = $filter['name'];
-				$function = $filter['function'];
-
-				if (array_key_exists($name, $_POST)) {
-					$stringList = array_filter($stringList, $function);
-				} 
-			}
-		?>
-		<p class="calm-voice special"><?=implode(" ", $stringList)?></p>
-	</div>
-</div>

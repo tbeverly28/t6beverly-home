@@ -1,40 +1,29 @@
 <?php 
-	$max = "5";
+	$max = 5;
+	$_POST['mySelect'] = $max;
 
-	if ( isset($_POST["submitted"]) ) {
+	if ($submitted) {
 		$max = intval($_POST["mySelect"]); 
 	}
+
+	if ($cleared) {
+		$max = 0; 
+		unset($_POST['mySelect']);
+	}	
 ?>
 
 <!-- Chapter 6 Exercise 30: Multiplication Table -->
-<form method="POST" class="myForm">
-	<div class="field">
-		<label for="baseNumber" class="direction-voice">Choose a base number</label>
+<output class="fullscreen">
+	<?php 
+		if ($max < 0 || $max > 12) {
+			$failed = true;
+			$errorMsg = "Base number is not within range.";
+	} else { ?>
 
-		<select name="mySelect" id="baseNumber" class="calm-voice">
-			<option hidden>Options 0 to 12</option>
-
-			<?php for ($base = 0; $base <= 12; $base++) { ?>
-				<option value="<?=$base?>" class="calm-voice">
-					<?=$base?>
-				</option>
-			<?php	} ?>
-		</select>
-	</div>
-
-	<a href="form-garden/e4p?id=<?=$id?>" class="direction-voice reset">Reset</a>
-
-	<button type="submit" name="submitted" class="direction-voice">Submit</button>
-</form>
-
-<div class="output">
-	<h3 class="attention-voice">output</h3>
-
-	<p class="calm-voice">Base Number = <?=$max?></p>
+	<h3 class="attention-voice">Base Number = <?=$max?></h3>
 
 	<!-- dynamic styling? please don't stone me for this. account for leftmost column and 0 start-->
-	<style> tr { grid-column: span <?=$max + 2?>;} </style>
-
+	<style> tr { grid-column: span <?=$max + 2?>; } </style>
 	<table class="simple-grid">
 		<tbody>
 			<tr>
@@ -55,4 +44,28 @@
 			<?php } ?>
 		</tbody>
 	</table>
-</div>
+	<?php } ?>
+</output>
+
+<form method="POST" class="myForm">
+	<div class="field">
+		<label for="baseNumber" class="direction-voice">Choose a base number</label>
+
+		<select name="mySelect" id="baseNumber" class="calm-voice">
+			<option hidden>Options 0 to 12</option>
+
+			<?php for ($base = 0; $base <= 12; $base++) { ?>
+				<option 
+					value="<?=$base?>"
+					class="calm-voice" 
+					<?=setState(isset($_POST['mySelect']) && $_POST['mySelect'] == $base,'selected')?>
+				>
+					<?=$base?>
+				</option>
+			<?php	} ?>
+		</select>
+	</div>
+
+	<?php require('../controls.php')?>
+</form>
+
