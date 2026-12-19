@@ -24,7 +24,7 @@
 			$principal = floatval($principal);
 			$interest = floatval($interest); 
 			$years = intval($years);
-			$amount = $principal * (1 + $interest  * $years);
+			$amount = $principal * (1 + ($interest / 100)  * $years);
 	?>
 
 	<p class="calm-voice special">After <?=$years?> years at <?=$interest?>%, the investment will be worth $<?=$amount?>.</p>
