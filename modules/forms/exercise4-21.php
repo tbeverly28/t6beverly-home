@@ -30,10 +30,11 @@
 
 <form method="POST" class="myForm">
 	<div class="field">
-		<label for="e21Num" class="direction-voice">
-			Number
-			<span class="quiet-voice special">(1 to 12)</span>
-		</label>
+		<h2>	
+			<label for="e21Num" class="direction-voice singular">
+				Number <span class="quiet-voice special">(1 to 12)</span>
+			</label>
+		</h2>
 		<input id="e21Num" type="number" class="calm-voice" name="num" value='<?=$num?>' step='1' min='1' max='12'>
 	</div>
 

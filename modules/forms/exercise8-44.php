@@ -190,7 +190,10 @@
 
 <form method="POST" class="myForm">
 	<div class="field">
-		<label for="e44Query" class="direction-voice">Search a team name</label>
+		<h2>
+			<label for="e44Query" class="direction-voice singular">Search a team name</label>
+		</h2>
+		
 		<input id="e44Query" type="search" class="calm-voice" name="query" value='<?=$query?>'>
 	</div>
 

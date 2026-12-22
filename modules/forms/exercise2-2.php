@@ -29,7 +29,7 @@
 
 <form method="POST" class="myForm">
 	<div class="field">
-		<label for="e4Text" class="direction-voice">Enter text</label>
+		<h2><label for="e4Text" class="direction-voice singular">Enter text</label></h2>
 		<input id="e4Text" type="text" class="calm-voice" name="text" value='<?=$text?>'>
 	</div>
 

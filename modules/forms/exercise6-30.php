@@ -49,7 +49,7 @@
 
 <form method="POST" class="myForm">
 	<div class="field">
-		<label for="baseNumber" class="direction-voice">Choose a base number</label>
+		<h2><label for="baseNumber" class="direction-voice singular">Choose a base number</label></h2>
 
 		<select name="mySelect" id="baseNumber" class="calm-voice">
 			<option hidden>Options 0 to 12</option>

@@ -1,5 +1,5 @@
 <div class="more-forms">
-	<h3 class="direction-voice">more forms</h3>
+	<h2 class="direction-voice">more forms</h2>
 	<!-- needs a skip link -->
 
 	<ol class="form-links">

@@ -35,7 +35,9 @@
 
 <form method="POST" class="myForm">
 	<div class="field">
-		<label for="e33Question" class="direction-voice">What would you like to know?</label>
+		<h2>
+			<label for="e33Question" class="direction-voice singular">What would you like to know?</label>
+		</h2>
 		<input id="e33Question" type="text" class="calm-voice" name="question" value='<?=$question?>' placeholder='Will I become a great designer?' required>
 	</div>
 

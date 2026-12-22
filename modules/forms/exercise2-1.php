@@ -25,7 +25,8 @@
 
 <form method="POST" class="myForm">
 	<div class="field">
-		<label for="e1Name" class="direction-voice">Name</label>
+		<!-- https://design-system.service.gov.uk/components/text-input/ -->
+		<h2><label for="e1Name" class="direction-voice singular">Enter a name</label></h2>
 		<input id="e1Name" type="text" class="calm-voice" name="name" value='<?=$name?>'>
 	</div>
 
