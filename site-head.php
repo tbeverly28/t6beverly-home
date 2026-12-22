@@ -28,9 +28,9 @@
 		<nav class="site-nav">
 			<ul>
 				<li>
-					<a class="logo block" href="">
+					<a class="logo block" href="" aria-label="return to homepage">
 						<picture class="img-container">	
-							<img src="assets/images/meta-share.png" alt="smile">
+							<img src="assets/images/meta-share.png" alt="robot smiling">
 						</picture>
 					</a>
 				</li>

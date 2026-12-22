@@ -11,6 +11,15 @@
 ?>
 
 <!-- Chapter 2 Exercise 2: Counting Characters -->
+<form method="POST" class="myForm">
+	<div class="field">
+		<h2><label for="e4Text" class="direction-voice singular">Enter text</label></h2>
+		<input id="e4Text" type="text" class="calm-voice" name="text" value='<?=$text?>'>
+	</div>
+
+	<?php require('../controls.php')?>
+</form>
+
 <output>
 	<div class="theface"></div>
 
@@ -26,14 +35,5 @@
 		$errorMsg = "Text must be non-empty.";
 	}?>
 </output>
-
-<form method="POST" class="myForm">
-	<div class="field">
-		<h2><label for="e4Text" class="direction-voice singular">Enter text</label></h2>
-		<input id="e4Text" type="text" class="calm-voice" name="text" value='<?=$text?>'>
-	</div>
-
-	<?php require('../controls.php')?>
-</form>
 
 

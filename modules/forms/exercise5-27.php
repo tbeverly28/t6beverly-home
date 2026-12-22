@@ -21,40 +21,6 @@
 ?>
 
 <!-- Chapter 5 Exercise 27: Validating Inputs -->
-<output>
-	<div class="theface"></div>
-
-	<?php 
-		if (isValidName($first)) {
-			echo "<p class='calm-voice special'>First name is valid</p>"; 
-		} else {
-			$failed = true;
-			$errorMsg .= "First name is invalid.<br>";
-		}
-
-		if (isValidName($last)) {
-			echo "<p class='calm-voice special'>Last name is valid</p>"; 
-		} else {
-			$failed = true;
-			$errorMsg .= "Last name is invalid.<br>";
-		}
-
-		if (isValidEmployeeID($empID)) {
-			echo "<p class='calm-voice special'>Employee ID is valid</p>"; 
-		} else {
-			$failed = true;
-			$errorMsg .= "Employee ID is invalid.<br>";
-		}
-
-		if (isValidZip($zip)) {
-			echo "<p class='calm-voice special'>ZIP code is valid</p>"; 
-		} else {
-			$failed = true;
-			$errorMsg .= "ZIP code is invalid.<br>";
-		}
-	?>
-</output>
-
 <form method="POST" class="myForm wider" id="e27Form">
 	<div class="field">
 		<label for="e27First" class="direction-voice">
@@ -95,3 +61,36 @@
 	<?php require('../controls.php')?>
 </form>
 
+<output>
+	<div class="theface"></div>
+
+	<?php 
+		if (isValidName($first)) {
+			echo "<p class='calm-voice special'>First name is valid</p>"; 
+		} else {
+			$failed = true;
+			$errorMsg .= "First name is invalid.<br>";
+		}
+
+		if (isValidName($last)) {
+			echo "<p class='calm-voice special'>Last name is valid</p>"; 
+		} else {
+			$failed = true;
+			$errorMsg .= "Last name is invalid.<br>";
+		}
+
+		if (isValidEmployeeID($empID)) {
+			echo "<p class='calm-voice special'>Employee ID is valid</p>"; 
+		} else {
+			$failed = true;
+			$errorMsg .= "Employee ID is invalid.<br>";
+		}
+
+		if (isValidZip($zip)) {
+			echo "<p class='calm-voice special'>ZIP code is valid</p>"; 
+		} else {
+			$failed = true;
+			$errorMsg .= "ZIP code is invalid.<br>";
+		}
+	?>
+</output>

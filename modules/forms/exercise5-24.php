@@ -14,6 +14,20 @@
 ?>
 
 <!-- Chapter 5 Exercise 27: Anagram Checker -->
+<form method="POST" class="myForm">
+	<div class="field">
+		<label for="e24Word1" class="direction-voice">Enter your first word</label>
+		<input id="e24Word1" type="text" class="calm-voice" name="word1" value='<?=$word1?>' required>
+	</div>
+
+	<div class="field">
+		<label for="e24Word2" class="direction-voice">Enter your second word</label>
+		<input id="e24Word2" type="text" class="calm-voice" name="word2" value='<?=$word2?>' required>
+	</div>
+
+	<?php require('../controls.php')?>
+</form>
+
 <output>
 	<div class="theface"></div>
 	
@@ -28,18 +42,4 @@
 			<p class='calm-voice special'><?=$word1?> and <?=$word2?> are not anagrams.</p>
 	<?php } ?>
 </output>
-
-<form method="POST" class="myForm">
-	<div class="field">
-		<label for="e24Word1" class="direction-voice">Enter your first word</label>
-		<input id="e24Word1" type="text" class="calm-voice" name="word1" value='<?=$word1?>' required>
-	</div>
-
-	<div class="field">
-		<label for="e24Word2" class="direction-voice">Enter your second word</label>
-		<input id="e24Word2" type="text" class="calm-voice" name="word2" value='<?=$word2?>' required>
-	</div>
-
-	<?php require('../controls.php')?>
-</form>
 

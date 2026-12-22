@@ -167,6 +167,18 @@
 ?>
 
 <!-- Chapter 8 Exercise 44: Product/Team Search -->
+<form method="POST" class="myForm">
+	<div class="field">
+		<h2>
+			<label for="e44Query" class="direction-voice singular">Search a team name</label>
+		</h2>
+		
+		<input id="e44Query" type="search" class="calm-voice" name="query" value='<?=$query?>'>
+	</div>
+
+	<?php require('../controls.php')?>
+</form>
+
 <output>
 	<div class="theface"></div>
 
@@ -187,15 +199,3 @@
 			$errorMsg = "Team not found.";
 		} ?>
 </output>
-
-<form method="POST" class="myForm">
-	<div class="field">
-		<h2>
-			<label for="e44Query" class="direction-voice singular">Search a team name</label>
-		</h2>
-		
-		<input id="e44Query" type="search" class="calm-voice" name="query" value='<?=$query?>'>
-	</div>
-
-	<?php require('../controls.php')?>
-</form>

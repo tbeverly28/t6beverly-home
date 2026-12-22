@@ -40,31 +40,6 @@
 ?>
 
 <!-- Chapter 7 Exercise 38: Filter Strings -->
-<output>
-	<div class="theface"></div>
-
-	<?php 
-		if ($strings == "") {
-			$failed = true;
-			$errorMsg = "Text area must not be empty.";
-		} else { ?>
-			<h3 class="attention-voice">filtered output</h3>
-			<?php
-				$stringList = explode(" ",$strings);
-
-				foreach ($filters as $filter) {
-					$name = $filter['name'];
-					$function = $filter['function'];
-
-					if (array_key_exists($name, $_POST)) {
-						$stringList = array_filter($stringList, $function);
-					} 
-				}
-			?>
-			<p class="calm-voice special"><?=implode(" ", $stringList)?></p>
-		<?php } ?>
-</output>
-
 <form method="POST" class="myForm" id="e38Form">
 	<div class="field">
 		<label for="e38Strings" class="direction-voice">Enter text</label>
@@ -96,4 +71,29 @@
 
 	<?php require('../controls.php')?>
 </form>
+
+<output>
+	<div class="theface"></div>
+
+	<?php 
+		if ($strings == "") {
+			$failed = true;
+			$errorMsg = "Text area must not be empty.";
+		} else { ?>
+			<h3 class="attention-voice">filtered output</h3>
+			<?php
+				$stringList = explode(" ",$strings);
+
+				foreach ($filters as $filter) {
+					$name = $filter['name'];
+					$function = $filter['function'];
+
+					if (array_key_exists($name, $_POST)) {
+						$stringList = array_filter($stringList, $function);
+					} 
+				}
+			?>
+			<p class="calm-voice special"><?=implode(" ", $stringList)?></p>
+		<?php } ?>
+</output>
 

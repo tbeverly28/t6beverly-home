@@ -14,6 +14,26 @@
 ?>
 
 <!-- Chapter 2 Exercise 5: Simple Math -->
+<form method="POST" class="myForm">
+	<div class="field">
+		<label for="e5Num1" class="direction-voice">
+			Enter first number
+			<span class="quiet-voice special">(100 Max)</span>
+		</label>
+		<input id="e5Num1" type="number" class="calm-voice" name="num1" value='<?=$num1?>' step='0.01' max='100' inputmode='decimal'>
+	</div>
+
+	<div class="field">
+		<label for="e5Num2" class="direction-voice">
+			Enter second number
+			<span class="quiet-voice special">(100 Max)</span>
+		</label>
+		<input id="e5Num2" type="number" class="calm-voice" name="num2" value='<?=$num2?>' step='0.01' max='100' inputmode='decimal'>
+	</div>
+
+	<?php require('../controls.php')?>
+</form>
+
 <output>
 	<div class="theface"></div>
 	
@@ -36,23 +56,3 @@
 		$errorMsg = "1 or more numbers must be entered.";
 	} ?>
 </output>
-
-<form method="POST" class="myForm">
-	<div class="field">
-		<label for="e5Num1" class="direction-voice">
-			Enter first number
-			<span class="quiet-voice special">(100 Max)</span>
-		</label>
-		<input id="e5Num1" type="number" class="calm-voice" name="num1" value='<?=$num1?>' step='0.01' max='100' inputmode='decimal'>
-	</div>
-
-	<div class="field">
-		<label for="e5Num2" class="direction-voice">
-			Enter second number
-			<span class="quiet-voice special">(100 Max)</span>
-		</label>
-		<input id="e5Num2" type="number" class="calm-voice" name="num2" value='<?=$num2?>' step='0.01' max='100' inputmode='decimal'>
-	</div>
-
-	<?php require('../controls.php')?>
-</form>

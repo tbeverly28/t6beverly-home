@@ -11,6 +11,19 @@
 ?>
 
 <!-- Chapter 4 Exercise 21: Numbers to Names -->
+<form method="POST" class="myForm">
+	<div class="field">
+		<h2>	
+			<label for="e21Num" class="direction-voice singular">
+				Enter a number <span class="quiet-voice special">(1 to 12)</span>
+			</label>
+		</h2>
+		<input id="e21Num" type="number" class="calm-voice" name="num" value='<?=$num?>' step='1' min='1' max='12'>
+	</div>
+
+	<?php require('../controls.php')?>
+</form>
+
 <output>
 	<div class="theface"></div>
 
@@ -27,16 +40,3 @@
 				$errorMsg = "Number out of range.";
 			} ?>
 </output>
-
-<form method="POST" class="myForm">
-	<div class="field">
-		<h2>	
-			<label for="e21Num" class="direction-voice singular">
-				Enter a number <span class="quiet-voice special">(1 to 12)</span>
-			</label>
-		</h2>
-		<input id="e21Num" type="number" class="calm-voice" name="num" value='<?=$num?>' step='1' min='1' max='12'>
-	</div>
-
-	<?php require('../controls.php')?>
-</form>

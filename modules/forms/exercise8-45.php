@@ -19,22 +19,6 @@
 ?>
 
 <!-- Chapter 8 Exercise 45: Word Finder -->
-<output>
-	<div class="theface"></div>
-
-	<?php 
-		if ($search == "" || $subject == "") {
-			$failed = true;
-			$errorMsg = "The text to be searched and phrase to be replaced cannot be empty.";
-		} else { 
-			$replacement = str_replace(strtolower($search),strtolower($replace),strtolower($subject));
-		?>
-			<h3 class="attention-voice">replaced text</h3>
-
-			<p class="calm-voice special"><?=$replacement?></p>
-	<?php } ?>
-</output>
-
 <form method="POST" class="myForm" id="e45Form">
 	<div class="field">
 		<label for="e45Subject" class="direction-voice">Enter text</label>
@@ -55,3 +39,19 @@
 
 	<?php require('../controls.php')?>
 </form>
+
+<output>
+	<div class="theface"></div>
+
+	<?php 
+		if ($search == "" || $subject == "") {
+			$failed = true;
+			$errorMsg = "The text to be searched and phrase to be replaced cannot be empty.";
+		} else { 
+			$replacement = str_replace(strtolower($search),strtolower($replace),strtolower($subject));
+		?>
+			<h3 class="attention-voice">replaced text</h3>
+
+			<p class="calm-voice special"><?=$replacement?></p>
+	<?php } ?>
+</output>

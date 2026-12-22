@@ -17,24 +17,6 @@
 ?>
 
 <!-- Chapter 3 Exercise 12: Simple Interest -->
-<output>
-	<div class="theface"></div>
-	<?php 
-		if ( $principal > 0 && $years > 0 ) { 
-			$principal = floatval($principal);
-			$interest = floatval($interest); 
-			$years = intval($years);
-			$amount = $principal * (1 + ($interest / 100)  * $years);
-	?>
-
-	<p class="calm-voice special">After <?=$years?> years at <?=$interest?>%, the investment will be worth $<?=$amount?>.</p>
-
-	<?php } else {
-		$failed = true;
-		$errorMsg = "Principal amount and years must be > 0.";
-	}?>
-</output>
-
 <form method="POST" class="myForm">
 	<div class="field">
 		<label for="e12Principal" class="direction-voice">
@@ -62,3 +44,21 @@
 
 	<?php require('../controls.php')?>
 </form>
+
+<output>
+	<div class="theface"></div>
+	<?php 
+		if ( $principal > 0 && $years > 0 ) { 
+			$principal = floatval($principal);
+			$interest = floatval($interest); 
+			$years = intval($years);
+			$amount = $principal * (1 + ($interest / 100)  * $years);
+	?>
+
+	<p class="calm-voice special">After <?=$years?> years at <?=$interest?>%, the investment will be worth $<?=$amount?>.</p>
+
+	<?php } else {
+		$failed = true;
+		$errorMsg = "Principal amount and years must be > 0.";
+	}?>
+</output>

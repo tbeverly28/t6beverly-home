@@ -12,6 +12,17 @@
 ?>
 
 <!-- Chapter 7 Exercise 33: Magic 8 Ball -->
+<form method="POST" class="myForm">
+	<div class="field">
+		<h2>
+			<label for="e33Question" class="direction-voice singular">What would you like to know?</label>
+		</h2>
+		<input id="e33Question" type="text" class="calm-voice" name="question" value='<?=$question?>' placeholder='Will I become a great designer?' required>
+	</div>
+
+	<?php require('../controls.php')?>
+</form>
+
 <output class="fullscreen">
 	<picture class="img-container">	
 		<?php 
@@ -32,15 +43,3 @@
 			<?php } ?>
 	</picture>
 </output>
-
-<form method="POST" class="myForm">
-	<div class="field">
-		<h2>
-			<label for="e33Question" class="direction-voice singular">What would you like to know?</label>
-		</h2>
-		<input id="e33Question" type="text" class="calm-voice" name="question" value='<?=$question?>' placeholder='Will I become a great designer?' required>
-	</div>
-
-	<?php require('../controls.php')?>
-</form>
-

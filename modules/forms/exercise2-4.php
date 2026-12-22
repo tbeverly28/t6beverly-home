@@ -26,32 +26,6 @@
 ?>
 
 <!-- Chapter 2 Exercise 4: MadLib -->
-<output>
-	<div class="theface"></div>
-	
-	<?php 
-		if (($noun !== '') && ($verb !== '') && ($adj !== '') && ($adverb !== '')) {
-			switch ($tempNumber) {
-				case 0:
-	?>
-	<p class='calm-voice special'>Every morning, a/an <?=$noun?> <?=$adverb?> <?=$verb?> right onto my <?=$adj?> kitchen counter.</p>
-
-	<?php break; case 1: ?>
-	<p class='calm-voice special'>The <?=$adj?> restaurant downtown <?=$verb?> <?=$noun?> <?=$adverb?>.</p>
-
-	<?php break; case 2: ?>
-	<p class='calm-voice special'>During my presentation, a/an <?=$adj?> <?=$noun?> <?=$adverb?> <?=$verb?> across the conference room table.</p>
-
-	<?php break; case 3: ?>
-	<p class='calm-voice special'>At midnight, a/an <?=$adj?> <?=$noun?> <?=$adverb?> <?=$verb?> outside my bedroom window.</p>
-
-	<?php } 
-	} else {
-		$failed = true;
-		$errorMsg = "All fields must be non-empty.";
-	} ?>
-</output>
-
 <form method="POST" class="myForm" id="e4Form">
 	<div class="field">
 		<label for="e4Noun" class="direction-voice">
@@ -120,5 +94,31 @@
 		<p class="direction-voice formError"><?=$errorMsg?></p>
 	<?php } ?>
 </form>
+
+<output>
+	<div class="theface"></div>
+	
+	<?php 
+		if (($noun !== '') && ($verb !== '') && ($adj !== '') && ($adverb !== '')) {
+			switch ($tempNumber) {
+				case 0:
+	?>
+	<p class='calm-voice special'>Every morning, a/an <?=$noun?> <?=$adverb?> <?=$verb?> right onto my <?=$adj?> kitchen counter.</p>
+
+	<?php break; case 1: ?>
+	<p class='calm-voice special'>The <?=$adj?> restaurant downtown <?=$verb?> <?=$noun?> <?=$adverb?>.</p>
+
+	<?php break; case 2: ?>
+	<p class='calm-voice special'>During my presentation, a/an <?=$adj?> <?=$noun?> <?=$adverb?> <?=$verb?> across the conference room table.</p>
+
+	<?php break; case 3: ?>
+	<p class='calm-voice special'>At midnight, a/an <?=$adj?> <?=$noun?> <?=$adverb?> <?=$verb?> outside my bedroom window.</p>
+
+	<?php } 
+	} else {
+		$failed = true;
+		$errorMsg = "All fields must be non-empty.";
+	} ?>
+</output>
 
 
