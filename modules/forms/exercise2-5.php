@@ -40,7 +40,7 @@
 <form method="POST" class="myForm">
 	<div class="field">
 		<label for="e5Num1" class="direction-voice">
-			Number 1
+			Enter first number
 			<span class="quiet-voice special">(100 Max)</span>
 		</label>
 		<input id="e5Num1" type="number" class="calm-voice" name="num1" value='<?=$num1?>' step='0.01' max='100' inputmode='decimal'>
@@ -48,7 +48,7 @@
 
 	<div class="field">
 		<label for="e5Num2" class="direction-voice">
-			Number 2
+			Enter second number
 			<span class="quiet-voice special">(100 Max)</span>
 		</label>
 		<input id="e5Num2" type="number" class="calm-voice" name="num2" value='<?=$num2?>' step='0.01' max='100' inputmode='decimal'>

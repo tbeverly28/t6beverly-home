@@ -23,7 +23,7 @@
 </head>
 <body>
 	<header class="site-header">
-		<a href="#page-content" class="skip-link direction-voice">Skip to content</a>
+		<a href="<?=$_SERVER['SCRIPT_NAME'] . "#page-content"?>" class="skip-link direction-voice">Skip to content</a>
 		
 		<nav class="site-nav">
 			<ul>

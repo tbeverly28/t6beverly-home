@@ -285,6 +285,7 @@ body {
 			grid-row: 2;
 			grid-column: 1;
 			padding: var(--normal);
+			justify-content: space-between;
 		}
 
 		@container (min-width: 900px) {
@@ -1190,9 +1191,11 @@ output {
 		background-color: var(--off-white);
 		padding: 0 var(--tiny);
 		height: var(--interactable-size);
+		font-weight: 500;
 
 		&::placeholder {
 			color: var(--grayish);
+			font-weight: inherit;
 		}
 
 		&:focus {
@@ -1208,8 +1211,8 @@ output {
 	input[type='radio'] {
 		accent-color: var(--oklb-hsl-darker);
 		cursor: pointer;
-		aspect-ratio: 1;
-		width: 1em;
+		height: 2em;
+		width: 2em;
 
 		&:focus {
 			outline: initial;

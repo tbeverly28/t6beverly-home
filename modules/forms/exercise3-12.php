@@ -38,7 +38,7 @@
 <form method="POST" class="myForm">
 	<div class="field">
 		<label for="e12Principal" class="direction-voice">
-			Principal
+			Enter principal amount
 			<span class="quiet-voice special">(Initial Amount)</span>
 		</label>
 		<input id="e12Principal" type="number" class="calm-voice" name="principal" value='<?=$principal?>' min='0' step='0.01' inputmode='decimal'>
@@ -46,7 +46,7 @@
 
 	<div class="field">
 		<label for="e12Interest" class="direction-voice">
-			Interest Rate 
+			Enter interest rate 
 			<span class="quiet-voice special">(Annual)</span>
 		</label>
 		<input id="e12Interest" type="number" class="calm-voice" name="interest" value='<?=$interest?>' step = '0.01' inputmode='decimal'>
@@ -54,7 +54,7 @@
 
 	<div class="field">
 		<label for="e12Years" class="direction-voice">
-			Years
+			Enter years
 			<span class="quiet-voice special">(Number of years invested)</span>
 		</label>
 		<input id="e12Years" type="number" class="calm-voice" name="years" value='<?=$years?>' min='0' inputmode='numeric'>

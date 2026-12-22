@@ -106,9 +106,9 @@
 			<section class="page-section">
 				<inner-column class="snatched">
 					<form-wrapper class="<?=$wide ? 'wide' : 'slim'?>">
-						<?php include('../more-forms.php')?>
-
 						<?php include ROOT_PATH . "/modules/forms/exercise{$exercise['chapter']}-{$exercise['number']}.php"; ?>
+
+						<?php include('../more-forms.php')?>
 					</form-wrapper>
 				</inner-column>
 			</section>

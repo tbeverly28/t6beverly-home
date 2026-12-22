@@ -31,12 +31,12 @@
 
 <form method="POST" class="myForm">
 	<div class="field">
-		<label for="e24Word1" class="direction-voice">Word 1</label>
+		<label for="e24Word1" class="direction-voice">Enter your first word</label>
 		<input id="e24Word1" type="text" class="calm-voice" name="word1" value='<?=$word1?>' required>
 	</div>
 
 	<div class="field">
-		<label for="e24Word2" class="direction-voice">Word 2</label>
+		<label for="e24Word2" class="direction-voice">Enter your second word</label>
 		<input id="e24Word2" type="text" class="calm-voice" name="word2" value='<?=$word2?>' required>
 	</div>
 

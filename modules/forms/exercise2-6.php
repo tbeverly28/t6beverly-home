@@ -45,12 +45,12 @@
 
 <form method="POST" class="myForm">
 	<div class="field">
-		<label for="e6Current" class="direction-voice">Current Age</label>
+		<label for="e6Current" class="direction-voice">Enter your current age</label>
 		<input id="e6Current" type="number" class="calm-voice" name="age" value='<?=$age?>' min='0' inputmode='numeric'>
 	</div>
 
 	<div class="field">
-		<label for="e6Retire" class="direction-voice">Desired Retirement Age</label>
+		<label for="e6Retire" class="direction-voice">Enter your desired retirement age</label>
 		<input id="e6Retire" type="number" class="calm-voice" name="retire" value='<?=$retire?>' min='0' inputmode='numeric'>
 	</div>
 

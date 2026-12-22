@@ -20,8 +20,8 @@
 				$num = intval($num);
 				$date = date("F", mktime(0, 0, 0, $num, 5)); ?>
 
-			<h3 class="attention-voice"><?=$num?>'s Corresponding Month</h3>
-			<p class='calm-voice special'><?=$date?></p>
+			<p class="calm-voice special"><?=$num?>'s Corresponding Month</p>
+			<h3 class='attention-voice'><?=$date?></h3>
 			<?php } else {
 				$failed = true;
 				$errorMsg = "Number out of range.";
@@ -32,7 +32,7 @@
 	<div class="field">
 		<h2>	
 			<label for="e21Num" class="direction-voice singular">
-				Number <span class="quiet-voice special">(1 to 12)</span>
+				Enter a number <span class="quiet-voice special">(1 to 12)</span>
 			</label>
 		</h2>
 		<input id="e21Num" type="number" class="calm-voice" name="num" value='<?=$num?>' step='1' min='1' max='12'>

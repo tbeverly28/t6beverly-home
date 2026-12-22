@@ -7,7 +7,7 @@
 	$tempNumber = 0;
 	// needs to be set before loading
 	$_POST['tempNumber'] = $tempNumber;
-	$templates = ["kitchen", "restaurant", "presentation", "bedroom"];
+	$templates = ["Kitchen", "Restaurant", "Presentation", "Bedroom"];
 
 	if ($submitted) {
 		$noun = htmlspecialchars(trim($_POST["noun"]));

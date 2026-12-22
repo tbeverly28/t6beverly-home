@@ -40,12 +40,12 @@
 
 <form method="POST" class="myForm">
 	<div class="field">
-		<label for="e3Quote" class="direction-voice">Quote</label>
+		<label for="e3Quote" class="direction-voice">Enter a quote</label>
 		<input id="e3Quote" type="text" class="calm-voice" name="quote" value='<?=$quote?>' placeholder='You know nothing, Jon Snow' required>
 	</div>
 
 	<div class="field">
-		<label for="e3Author" class="direction-voice">Author</label>
+		<label for="e3Author" class="direction-voice">Enter an author</label>
 		<input id="e3Author" type="text" class="calm-voice" name="author" value='<?=$author?>' placeholder='Ygritte'>
 	</div>
 
